@@ -118,47 +118,25 @@ performers where they exist; for classical/art music name the **WORK not the per
 
 ## STEP 3 — Validation gate (run before committing; must PASS)
 
-Run this inline (adjust `STEM` and the prior-file glob to the region). It must print PASSED:
+The gate is a real script now — `tools/validate.py` — not a code block to paste. Run:
 
-```python
-import re, glob, sys
-STEM = "<the stem you just built>"
-PRIOR_GLOB = "<region-stem>_*_IMPORT.txt"   # this region's installments (includes the new one)
-imp = f"{STEM}_IMPORT.txt"
-
-def norm(s):
-    s = s.split(' - ')[0] if ' - ' in s else s          # TITLE ONLY — artist discarded
-    s = re.sub(r'\([^)]*\)', '', s)
-    for a,b in [('á','a'),('é','e'),('í','i'),('ó','o'),('ú','u'),('ñ','n'),('ü','u'),
-                ('ç','c'),('ã','a'),('õ','o'),('â','a'),('ê','e'),('ô','o')]:
-        s = s.replace(a,b)
-    return re.sub(r'[^a-z0-9]', '', s.lower())
-
-lines = [l.rstrip('\n') for l in open(imp, encoding='utf-8')]
-errs = []
-for i,l in enumerate(lines,1):
-    if l.count(' - ') >= 2: errs.append(f"two-sep line {i}: {l}")
-    if l.strip() == '':     errs.append(f"blank line {i}")
-seen = {}
-for i,l in enumerate(lines,1):
-    k = norm(l)
-    if k in seen: errs.append(f"internal dup line {i}: '{l}' vs line {seen[k][0]} '{seen[k][1]}'")
-    else: seen[k] = (i,l)
-prior = {}
-for f in sorted(glob.glob(PRIOR_GLOB)):
-    if f == imp: continue
-    for l in open(f, encoding='utf-8'):
-        l = l.rstrip('\n')
-        if l.strip(): prior.setdefault(norm(l), f)
-for i,l in enumerate(lines,1):
-    if norm(l) in prior: errs.append(f"CROSS dup line {i}: '{l}' already in {prior[norm(l)]}")
-named = sum(1 for l in lines if ' - ' in l)
-print(f"Lines: {len(lines)} | named: {named} | bare: {len(lines)-named}")
-if errs: print("VALIDATION FAILED:\n" + "\n".join("  "+e for e in errs)); sys.exit(1)
-print("VALIDATION PASSED")
+```
+python3 tools/validate.py --gate <the stem you just built>
 ```
 
-If it fails, fix the data in the build script, re-run STEP 2 then STEP 3, until it passes.
+It checks the new installment for blank lines, stray whitespace, two songs crammed onto one
+line, navigational headers that aren't tracks, non-ASCII characters, internal duplicate titles,
+and duplicate titles against every earlier installment in the same region. It prints the line /
+named / bare counts and exits non-zero on any error.
+
+If it fails, fix the data in the build script, re-run STEP 2, then STEP 3, until it passes.
+
+Other modes, if you need them:
+
+```
+python3 tools/validate.py --all              # the whole corpus (what CI runs)
+python3 tools/validate.py --region <stem>    # one region
+```
 
 ---
 
@@ -177,13 +155,31 @@ Edit `WORLD_MUSIC_SURVEY_ROADMAP.md`:
 ## STEP 5 — Region master (ONLY when you just built a region's LAST installment)
 
 If this installment completes the region (per its planned installment count in the roadmap):
+
 1. Build `MASTER_GUIDE_<region>_survey.md` — a narrative guide stitching the region's installments
    into one overview (intro + per-installment section summaries + through-lines).
-2. Build `MASTER_<REGION>_FULL_SURVEY_IMPORT.txt` — concatenate the region's installment
-   `_IMPORT.txt` files **in order 1..N**, keeping the **first occurrence** of each `norm()` key
-   (dedup by the same TITLE-ONLY norm above). Verify raw-line-count vs deduped-count and report both.
-3. In the roadmap, flip the region to **COMPLETE** (fill its master filename), and set the next
+2. Build the region's deduplicated import list with the script, not by hand:
+
+   ```
+   python3 tools/build_masters.py --region <region-stem> --out MASTER_<REGION>_FULL_SURVEY_IMPORT.txt
+   ```
+
+   It concatenates the region's installments in order and collapses duplicates on **title+artist**,
+   merging credit variants. Note this is deliberately looser than the STEP 3 gate, which is
+   title-only: the gate's job is to stop near-miss restatements being written in the first place,
+   but a master assembled on title alone would delete genuinely different songs that share a title.
+   It reports raw and deduped counts.
+3. Rebuild the world master and the manifest, which now include the new region:
+
+   ```
+   python3 tools/build_masters.py --world
+   python3 tools/build_manifest.py
+   ```
+
+4. In the roadmap, flip the region to **COMPLETE** (fill its master filename), and set the next
    region to `IN PROGRESS` / active (or note the survey is done if it was the last region).
+5. Also add the new region to `MASTER_GUIDE_world_survey.md` (the grand index) and to
+   `BUILD_ORDER` / `REGION_MASTERS` in `tools/build_masters.py` and `tools/build_manifest.py`.
 
 ---
 

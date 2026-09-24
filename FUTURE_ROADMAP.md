@@ -136,17 +136,54 @@ work, and any of them can run while the others sit.
 Effort is given in **loop iterations** (one unattended session, the unit this project is already built
 in) or in plain sessions for non-loop work.
 
-### Phase 0 — Closeout (do this first; it unblocks everything else)
+### Phase 0 — Closeout ✅ **DONE (2026-09-24)**
 
-| # | Feature | What it is | Effort |
+| # | Feature | What it is | Status |
 |---|---|---|---|
-| 0.1 | **Rewrite the README** | Replace the stale "Latin America in progress / waiting on uploads" text with the real state: what the survey is, what's in it, the numbers, how to use the import files, how the loop works and that it's stopped. | 1 session |
-| 0.2 | **Rename the US master** | `MASTER_FULL_SURVEY_IMPORT.txt` → `MASTER_USA_FULL_SURVEY_IMPORT.txt`, freeing the honest name for 0.4. | trivial |
-| 0.3 | **`MASTER_GUIDE_world_survey.md`** | The grand index the original roadmap deferred: one narrative front door to all 18 regions + capstone, with the planet-wide through-lines (the African rhythmic diaspora, the maqam/raga modal families, the colonial-port fusions, the streaming convergence) and links into every region guide. This is the piece that makes the whole thing feel like one work. | 1 iteration |
-| 0.4 | **`MASTER_WORLD_FULL_SURVEY_IMPORT.txt`** | The planet-wide deduplicated import: all 4,882 entries, one global dedup pass, a stated policy for the 63 cross-region overlaps, and a report of what was dropped and why. | 1 iteration |
-| 0.5 | **Extract `validate.py`** | Lift the gate out of the runbook prose into a real script with a `--all` mode that checks every file in the repo. Fix the two-separator false positives (whitelist known titles or require the separator to split a plausible artist). Add a non-ASCII check. | 1 session |
-| 0.6 | **Regenerate the manifest** | Rewrite `build_manifest.py`, regenerate `SURVEY_FILE_MANIFEST.md` against all 107 installments. | 1 session |
-| 0.7 | **CI** | GitHub Actions running `validate.py --all` plus a manifest-freshness check on every push. Stops the corpus from rotting again. | 1 session |
+| 0.1 | **Rewrite the README** | Replaced the stale "Latin America in progress / waiting on uploads" text with the real state, the numbers, how to listen, the editorial conventions, and how the loop works. | ✅ |
+| 0.2 | **Rename the US master** | `MASTER_FULL_SURVEY_IMPORT.txt` → `MASTER_USA_FULL_SURVEY_IMPORT.txt`; references updated. | ✅ |
+| 0.3 | **`MASTER_GUIDE_world_survey.md`** | The grand index: nine planet-wide through-lines (the African rhythmic taproot and its return voyage, the maqam/raga modal family, the colonial port as fusion engine, instruments as migrants, the mission hymnal, recording technology as author, the synchronised 1950–75 golden ages, diaspora-as-geography, today's convergence), all nineteen surveys, and an honest list of what's still missing. | ✅ |
+| 0.4 | **`MASTER_WORLD_FULL_SURVEY_IMPORT.txt`** | **4,843 tracks**, the whole planet deduplicated, plus `MASTER_WORLD_DEDUP_REPORT.md` recording every collapse and exclusion. | ✅ |
+| 0.5 | **Extract `validate.py`** | `tools/validate.py` + `tools/surveylib.py`. Four modes, false positives fixed, new checks added. | ✅ |
+| 0.6 | **Regenerate the manifest** | `tools/build_manifest.py`, with a `--check` mode CI uses to stop it drifting again. | ✅ |
+| 0.7 | **CI** | `.github/workflows/validate.yml` — validates the corpus, checks the manifest, and verifies the world master is reproducible from its inputs. | ✅ |
+
+**Decisions made during Phase 0** (these were open questions in Part 6):
+
+- **Global dedup policy — resolved.** The world master keys on **title + artist**, not title alone,
+  keeping first occurrence in build order. Title-only is right as the *gate* when writing a new
+  installment, but wrong for assembling a master: applied there it deletes genuinely different songs
+  that share a title. Gershwin's "Summertime" and Vybz Kartel's "Summer Time" both survive; a track
+  two neighbouring regions both claim is kept once. 46 cross-region collapses, all listed in the report.
+
+**Bugs found and fixed during Phase 0** (none of these were known when the plan was written):
+
+- **31 tracks were missing from the US master**, including *Strange Fruit* — Billie Holiday. All 31
+  came from `american_music_survey_PART1` and were never folded in. The regenerated master recovers
+  **55** entries in total (the other 24 were distinct songs deleted by title-only dedup — James
+  Taylor's "Oh! Susanna" lost to the 2nd South Carolina String Band's, and so on). The US master goes
+  from **839 → 885 tracks** with zero losses: the 9 entries whose text changed are casing and credit
+  variants of songs still present. All other 17 region masters verified complete.
+- **39 navigational section headers had leaked into the import files as if they were tracks**
+  ("Toward Jamaica & the wider Caribbean (roads ahead)"), propagating to 78 lines across the region
+  masters. Searching for those in a music service returns nothing. They are excluded from the world
+  master and flagged by the validator. **They are still present in the 18 region masters** — purging
+  them there changes those files' published track counts, so it's listed as 0.8 below rather than done
+  silently.
+- The validator's two-separator rule was flagging real titles (*River Deep - Mountain High*); it now
+  parses them correctly.
+
+**Left deliberately undone:**
+
+| # | Item | Why it's not done |
+|---|---|---|
+| 0.8 | **Purge the 78 navigational headers from the 18 region masters** | Changes the published track count of every region (e.g. Caribbean 172 → 168) and every count in the roadmap, the region guides and the progress log. One command plus a counts sweep — but it rewrites the project's headline numbers, so it's your call. |
+| 0.9 | **Normalise the 30 remaining non-ASCII characters** | `Konono Nº1`, `Maître Gims`, `Ali Farka Touré`, `Fulɓe`. The house convention is transliterated ASCII, and a music-service search does better without them — but some are the artist's actual name, so it's an editorial call, not a mechanical one. |
+
+**Note on the corpus's headline number.** It was "~4,882 tracks", the sum of the 18 region masters.
+That figure double-counted 46 cross-region entries, included 78 navigational non-tracks, and omitted
+the 31 lost US tracks. The honest number is now **4,843 unique tracks** in the world master, from
+5,115 raw entries across 107 installments.
 
 ### Phase 1 — Platform: make the corpus queryable
 
@@ -203,11 +240,11 @@ traditions**; **work songs and the rhythm of labor**.
 
 ## Part 5 — What I'd actually do, in order
 
-1. **Phase 0 in full.** Seven small items, most of them one session. It ends with the README telling
-   the truth, a grand master guide and a real planet-wide playlist, and CI that stops the rot. The
-   project *finishes* rather than just stopping.
-2. **1.1 `tracks.json`.** Nothing expensive should be attempted before this exists. It's the difference
-   between a folder of text files and a dataset, and it's what makes Phase 2 nearly free.
+1. ~~**Phase 0 in full.**~~ ✅ Done 2026-09-24. The README tells the truth, there's a grand master
+   guide and a real planet-wide playlist, 55 lost US tracks are recovered, and CI stops the rot.
+2. **1.1 `tracks.json`.** ← **next.** Nothing expensive should be attempted before this exists. It's
+   the difference between a folder of text files and a dataset, and it's what makes Phase 2 nearly
+   free. `tools/surveylib.py` already has the parsing primitives it needs.
 3. **All of Phase 2.** Once 1.1 lands, the curated cuts are scripts, not labor — and they're the part
    you'll actually *use*, because "the world in the 1960s" is a listening experience no single region
    guide can give you.
@@ -216,15 +253,12 @@ traditions**; **work songs and the rhythm of labor**.
 5. **Then choose**: the website (1.5) if you want other people to see this, or Phase 3 content if you
    want it to keep growing. These are different projects with the same corpus.
 
----
-
 ## Part 6 — Open decisions (I can't make these for you)
 
 1. **Who is this for?** A private listening library, or something published? Every Phase 1 answer
    changes depending — the website and the book only matter if other people see it.
-2. **Global dedup policy.** When a track is legitimately in two region masters (Caribbean *and* Latin
-   America both claim "Gasolina"), does the world master keep the first by build order, assign each
-   track a canonical home region, or keep both with a note? Affects 63 entries.
+2. ~~**Global dedup policy.**~~ ✅ **Resolved in Phase 0**: title+artist, first occurrence in build
+   order. See the Phase 0 table above.
 3. **Is Phase 1 "done" or "version one"?** If new regions keep arriving, the loop and its conventions
    stay load-bearing and deserve the investment in 1.2 and 0.7. If the corpus is frozen, the platform
    work matters more than the build machinery.
