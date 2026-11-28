@@ -9,12 +9,22 @@ layer we can represent through to today, weaving **art music + folk/traditional 
 one chronological narrative. Each installment is delivered twice — as something you read, and as
 something you listen to.
 
-**Start here:** [`MASTER_GUIDE_world_survey.md`](MASTER_GUIDE_world_survey.md) — the grand index, the
+**What's next:** this corpus is becoming a full-stack web app — an **ASP.NET Core (.NET 10) API**
+over **SQL Server**, an **Angular** front end, hosted on **Azure**. See [`ROADMAP.md`](ROADMAP.md).
+
+**About this project.** I designed and directed this as a data pipeline: an automated loop of AI
+sessions generated each installment from Python build scripts, and a validation tool and CI checks
+catch duplicates and formatting errors on every push. My work is the design, the rules, the tooling
+and the review; the music writing was AI-generated under those rules.
+
+**Start here:** [`survey/MASTER_GUIDE_world_survey.md`](survey/MASTER_GUIDE_world_survey.md) — the grand index, the
 planet-wide through-lines, and a route into all nineteen surveys.
 
 ---
 
 ## Listening
+
+All the files named below live in `survey/`.
 
 Import files are plain `Title - Artist`, one per line, ready to paste into
 [TuneMyMusic](https://www.tunemymusic.com/) for YouTube Music, Spotify or Apple Music.
@@ -68,17 +78,17 @@ These are load-bearing, and they're why the surveys read as one work:
 ## Repo layout
 
 ```
-MASTER_GUIDE_world_survey.md        the grand index — start here
-MASTER_WORLD_FULL_SURVEY_IMPORT.txt the whole planet, deduplicated
-MASTER_WORLD_DEDUP_REPORT.md        how it was assembled
-MASTER_GUIDE_<region>_survey.md     18 region guides
-MASTER_<REGION>_FULL_SURVEY_IMPORT.txt  18 region playlists
-<region>_<N>_<ERA>.md / _IMPORT.txt 107 installments
-build_<name>.py                     85 build scripts (the data source of truth)
+README.md, ROADMAP.md, LICENSE
+survey/                             the corpus
+  MASTER_GUIDE_world_survey.md        the grand index — start here
+  MASTER_WORLD_FULL_SURVEY_IMPORT.txt the whole planet, deduplicated
+  MASTER_GUIDE_<region>_survey.md     18 region guides
+  MASTER_<REGION>_FULL_SURVEY_IMPORT.txt  18 region playlists
+  <region>_<N>_<ERA>.md / _IMPORT.txt 107 installments
+  SURVEY_FILE_MANIFEST.md             generated inventory of every file
+  build/build_<name>.py               85 build scripts (the data source of truth)
 tools/                              validate, build masters, build manifest
-WORLD_MUSIC_SURVEY_ROADMAP.md       the Phase 1 build record — complete
-FUTURE_ROADMAP.md                   the forward plan
-CLAUDE_CODE_CONTINUE_SURVEY.md      cold-start runbook for the build loop
+docs/                               build roadmap, backlog, and the loop's runbook
 ```
 
 ## Tools
@@ -96,16 +106,20 @@ CI runs `validate.py --all` and a manifest freshness check on every push.
 ## How it was built
 
 An unattended, self-re-arming loop. A scheduled trigger fired a **fresh, zero-context session**, which
-read `CLAUDE_CODE_CONTINUE_SURVEY.md` for the procedure and `WORLD_MUSIC_SURVEY_ROADMAP.md` for what was
+read `docs/CLAUDE_CODE_CONTINUE_SURVEY.md` for the procedure and `docs/WORLD_MUSIC_SURVEY_ROADMAP.md` for what was
 next, built exactly **one** installment, ran the validation gate, updated the roadmap, committed, pushed,
 and scheduled its own successor. All continuity lived on disk, so context never accumulated across ~107
 iterations. The loop stopped itself when the roadmap went fully COMPLETE.
 
-**The loop is currently stopped.** `FUTURE_ROADMAP.md` §7 explains how to restart it for a new region.
+**The loop is currently stopped.** `docs/FUTURE_ROADMAP.md` §7 explains how to restart it for a new region.
+
+## License
+
+Code (`tools/`, `survey/build/`) is MIT. The guides and playlists are CC BY 4.0. See [`LICENSE`](LICENSE).
 
 ## Status
 
 Phase 1 — the nineteen surveys — is **complete**. What it doesn't yet cover, and what it could grow
-into, is enumerated in [`FUTURE_ROADMAP.md`](FUTURE_ROADMAP.md). The largest known gap is the **Horn of
+into, is enumerated in [`docs/FUTURE_ROADMAP.md`](docs/FUTURE_ROADMAP.md). The largest known gap is the **Horn of
 Africa** (Ethiopia, Eritrea, Somalia, Sudan), which the East African survey explicitly set aside as a
 separate survey that was never built.

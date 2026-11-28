@@ -10,7 +10,7 @@ Generated: 2026-11-28
 ## Control documents
 
 - `../README.md` — what this is, and how to use it
-- `../ROADMAP.md` — MISSING
+- `../ROADMAP.md` — where the project is going: the web app
 - `../docs/WORLD_MUSIC_SURVEY_ROADMAP.md` — the Phase 1 build roadmap — complete
 - `../docs/FUTURE_ROADMAP.md` — the content and tooling backlog
 - `../docs/CLAUDE_CODE_CONTINUE_SURVEY.md` — cold-start runbook for the build loop
