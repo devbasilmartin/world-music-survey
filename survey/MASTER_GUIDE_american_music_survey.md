@@ -1,7 +1,7 @@
 # The Story of American Music — Complete Master Guide
 
 A chronological survey of how American popular music evolved, from colonial recreations to the
-TikTok present. **839 tracks, ~500 years, one continuous story.** This guide reads as a single
+TikTok present. **885 tracks, ~500 years, one continuous story.** This guide reads as a single
 narrative; each decade also has its own detailed file (below).
 
 **The one idea that runs through everything:** American music is a series of *fusions*, born mostly
@@ -16,7 +16,7 @@ streaming/TikTok**, and each shift changed what a song even was.
 
 - **Read** this guide for the whole arc; open any decade's `_DEEP.md` file for the detailed
   strand-by-strand breakdown with track-level context.
-- **Listen** by importing **MASTER_FULL_SURVEY_IMPORT.txt** (839 tracks, deduplicated) into
+- **Listen** by importing **MASTER_USA_FULL_SURVEY_IMPORT.txt** (885 tracks, deduplicated) into
   YouTube Music via TuneMyMusic's text-file import. That single file is the entire survey.
 - "(Traditional)" items appear as bare titles so YouTube Music can surface a version to choose;
   the pre-recording era will need some manual searching.
@@ -100,7 +100,7 @@ to the spirituals and string bands at the very start of this survey.
 | 2000s | american_music_2000s_DEEP.md | 93 |
 | 2010s | american_music_2010s_DEEP.md | 89 |
 | 2020s | american_music_2020s_DEEP.md | 62 |
-| **ALL, deduplicated** | **MASTER_FULL_SURVEY_IMPORT.txt** | **839** |
+| **ALL, deduplicated** | **MASTER_USA_FULL_SURVEY_IMPORT.txt** | **885** |
 
 ---
 

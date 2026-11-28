@@ -1,0 +1,28 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate the corpus
+        run: python3 tools/validate.py --all
+
+      - name: Check the manifest is current
+        run: python3 tools/build_manifest.py --check
+
+      - name: Check the world master is current
+        run: |
+          cp survey/MASTER_WORLD_FULL_SURVEY_IMPORT.txt /tmp/world.before
+          python3 tools/build_masters.py --world
+          diff -q /tmp/world.before survey/MASTER_WORLD_FULL_SURVEY_IMPORT.txt \
+            || { echo "World master is stale — run tools/build_masters.py --world"; exit 1; }
