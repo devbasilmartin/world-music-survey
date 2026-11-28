@@ -34,3 +34,23 @@ jobs:
         run: |
           python3 -m pip install pytest
           python3 -m pytest tools/tests -q
+
+  dotnet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+
+      - name: Build the solution
+        run: dotnet build src/WorldMusicSurvey.slnx -c Release
+
+      - name: Run the .NET tests
+        run: dotnet test src/WorldMusicSurvey.slnx -c Release --no-build
+
+      - name: Check the EF model matches the migrations
+        run: |
+          dotnet tool restore
+          dotnet ef migrations has-pending-model-changes --project src/WorldMusicSurvey.Data --no-build --configuration Release
