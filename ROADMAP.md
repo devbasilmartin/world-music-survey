@@ -1,0 +1,24 @@
+# Roadmap
+
+Agreed direction (2026-11-28): turn the finished survey into a full-stack web app
+that shows off C#/.NET, Angular, SQL Server and Azure.
+
+## Stack
+- **Data:** parse every installment in `survey/` into structured rows (region, era,
+  section, title, artist) and load them into **SQL Server**.
+- **API:** **ASP.NET Core on .NET 10 (LTS)**, with parameterized queries or EF Core.
+  Endpoints for regions, eras, search and playlist export.
+- **Front end:** **Angular** (standalone components, signals). Region pages, era
+  timelines, full-text search, and one-click playlist export.
+- **Hosting:** **Azure** (App Service for the API, Static Web Apps for Angular,
+  Azure SQL for the database), deployed by GitHub Actions.
+
+## Steps
+1. Repo cleanup: folders, README, license. *(done in this branch)*
+2. `tracks.json` / `tracks.csv` export from the Python tools, with tests.
+3. Database schema and a seed loader.
+4. ASP.NET Core API with tests.
+5. Angular front end.
+6. Azure deployment and a live demo link plus screenshot in the README.
+
+The content and tooling backlog from the survey phase is in `docs/FUTURE_ROADMAP.md`.
