@@ -116,7 +116,7 @@ def render():
             L.append(f"- `{md}` + `{f}` — {count(f)} tracks{flag}")
         L.append("")
 
-    scripts = sorted(glob.glob("build/build_*.py"))
+    scripts = sorted(p.replace(os.sep, "/") for p in glob.glob("build/build_*.py"))
     L += ["## Build scripts", "",
           f"{len(scripts)} installment build scripts hold the track data as Python and emit both the",
           "`.md` and the `_IMPORT.txt`. The United States and Europe installments predate this",
