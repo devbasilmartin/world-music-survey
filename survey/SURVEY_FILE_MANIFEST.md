@@ -28,6 +28,13 @@ Generated: 2026-11-28
 - `../tools/validate.py` — the validation gate
 - `../tools/build_masters.py` — region and world master builders
 - `../tools/build_manifest.py` — this manifest's generator
+- `../tools/export_tracks.py` — structured track export for the database seed
+- `../tools/tests/test_export_tracks.py` — pytest tests for the track export
+
+## Exports
+
+- `tracks.json` — every installment track as structured rows
+- `tracks.csv` — the same rows as CSV
 
 ## Regions
 

@@ -42,6 +42,13 @@ TOOLS = [
     ("../tools/validate.py", "the validation gate"),
     ("../tools/build_masters.py", "region and world master builders"),
     ("../tools/build_manifest.py", "this manifest's generator"),
+    ("../tools/export_tracks.py", "structured track export for the database seed"),
+    ("../tools/tests/test_export_tracks.py", "pytest tests for the track export"),
+]
+
+EXPORTS = [
+    ("tracks.json", "every installment track as structured rows"),
+    ("tracks.csv", "the same rows as CSV"),
 ]
 
 REGION_MASTERS = {
@@ -87,6 +94,10 @@ def render():
 
     L += ["", "## Tools", ""]
     for path, note in TOOLS:
+        L.append(f"- `{path}` — {note}" if os.path.exists(path) else f"- `{path}` — MISSING")
+
+    L += ["", "## Exports", ""]
+    for path, note in EXPORTS:
         L.append(f"- `{path}` — {note}" if os.path.exists(path) else f"- `{path}` — MISSING")
 
     total_inst = total_tracks = 0
