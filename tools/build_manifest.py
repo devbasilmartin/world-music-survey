@@ -18,15 +18,16 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_masters import BUILD_ORDER, region_files  # noqa: E402
-from surveylib import read_entries  # noqa: E402
+from surveylib import enter_survey_dir, read_entries  # noqa: E402
 
 OUT = "SURVEY_FILE_MANIFEST.md"
 
 CONTROL = [
-    ("README.md", "what this is, and how to use it"),
-    ("WORLD_MUSIC_SURVEY_ROADMAP.md", "the Phase 1 build roadmap — complete"),
-    ("FUTURE_ROADMAP.md", "the forward plan"),
-    ("CLAUDE_CODE_CONTINUE_SURVEY.md", "cold-start runbook for the build loop"),
+    ("../README.md", "what this is, and how to use it"),
+    ("../ROADMAP.md", "where the project is going: the web app"),
+    ("../docs/WORLD_MUSIC_SURVEY_ROADMAP.md", "the Phase 1 build roadmap — complete"),
+    ("../docs/FUTURE_ROADMAP.md", "the content and tooling backlog"),
+    ("../docs/CLAUDE_CODE_CONTINUE_SURVEY.md", "cold-start runbook for the build loop"),
     ("SURVEY_FILE_MANIFEST.md", "this file"),
 ]
 
@@ -37,10 +38,10 @@ WORLD = [
 ]
 
 TOOLS = [
-    ("tools/surveylib.py", "shared normalizers and parsing"),
-    ("tools/validate.py", "the validation gate"),
-    ("tools/build_masters.py", "region and world master builders"),
-    ("tools/build_manifest.py", "this manifest's generator"),
+    ("../tools/surveylib.py", "shared normalizers and parsing"),
+    ("../tools/validate.py", "the validation gate"),
+    ("../tools/build_masters.py", "region and world master builders"),
+    ("../tools/build_manifest.py", "this manifest's generator"),
 ]
 
 REGION_MASTERS = {
@@ -115,7 +116,7 @@ def render():
             L.append(f"- `{md}` + `{f}` — {count(f)} tracks{flag}")
         L.append("")
 
-    scripts = sorted(glob.glob("build_*.py"))
+    scripts = sorted(glob.glob("build/build_*.py"))
     L += ["## Build scripts", "",
           f"{len(scripts)} installment build scripts hold the track data as Python and emit both the",
           "`.md` and the `_IMPORT.txt`. The United States and Europe installments predate this",
@@ -137,6 +138,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="exit 1 if the manifest is stale")
     args = ap.parse_args()
+    enter_survey_dir()
     new = render()
     if args.check:
         old = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""

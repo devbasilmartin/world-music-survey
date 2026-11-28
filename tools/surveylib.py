@@ -13,8 +13,20 @@ Two normalizers matter, and they are deliberately different:
                 "Gee"), so the planet-wide master must keep both.
 """
 
+import os
 import re
 import unicodedata
+
+# The corpus (installments, masters, guides, build scripts) lives in survey/.
+# Every tool works with paths relative to that folder, so call
+# enter_survey_dir() once at the start of main().
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SURVEY_DIR = os.path.join(REPO_ROOT, "survey")
+
+
+def enter_survey_dir():
+    """Make survey/ the working directory, whatever folder the tool was run from."""
+    os.chdir(SURVEY_DIR)
 
 # Real song titles that legitimately contain " - ". Without this the
 # two-separator check (which exists to catch two songs crammed onto one line)

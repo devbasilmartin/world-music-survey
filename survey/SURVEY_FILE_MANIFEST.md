@@ -3,16 +3,17 @@
 Auto-generated inventory of every file in the corpus. Regenerate with
 `tools/build_manifest.py`; CI fails if it drifts.
 
-Generated: 2026-09-24
+Generated: 2026-11-28
 
 ---
 
 ## Control documents
 
-- `README.md` — what this is, and how to use it
-- `WORLD_MUSIC_SURVEY_ROADMAP.md` — the Phase 1 build roadmap — complete
-- `FUTURE_ROADMAP.md` — the forward plan
-- `CLAUDE_CODE_CONTINUE_SURVEY.md` — cold-start runbook for the build loop
+- `../README.md` — what this is, and how to use it
+- `../ROADMAP.md` — MISSING
+- `../docs/WORLD_MUSIC_SURVEY_ROADMAP.md` — the Phase 1 build roadmap — complete
+- `../docs/FUTURE_ROADMAP.md` — the content and tooling backlog
+- `../docs/CLAUDE_CODE_CONTINUE_SURVEY.md` — cold-start runbook for the build loop
 - `SURVEY_FILE_MANIFEST.md` — this file
 
 ## The world master
@@ -23,10 +24,10 @@ Generated: 2026-09-24
 
 ## Tools
 
-- `tools/surveylib.py` — shared normalizers and parsing
-- `tools/validate.py` — the validation gate
-- `tools/build_masters.py` — region and world master builders
-- `tools/build_manifest.py` — this manifest's generator
+- `../tools/surveylib.py` — shared normalizers and parsing
+- `../tools/validate.py` — the validation gate
+- `../tools/build_masters.py` — region and world master builders
+- `../tools/build_manifest.py` — this manifest's generator
 
 ## Regions
 
@@ -227,91 +228,91 @@ convention and have no build script — their data lives only in the committed o
 
 <details><summary>All build scripts</summary>
 
-- `build_capstone.py`
-- `build_carib_1.py`
-- `build_carib_2.py`
-- `build_carib_3.py`
-- `build_carib_4.py`
-- `build_casia_1.py`
-- `build_casia_2.py`
-- `build_casia_3.py`
-- `build_casia_4.py`
-- `build_china_1.py`
-- `build_china_2.py`
-- `build_china_3.py`
-- `build_china_4.py`
-- `build_china_5.py`
-- `build_japan_1.py`
-- `build_japan_2.py`
-- `build_japan_3.py`
-- `build_japan_4.py`
-- `build_japan_5.py`
-- `build_jewish_1.py`
-- `build_jewish_2.py`
-- `build_jewish_3.py`
-- `build_jewish_4.py`
-- `build_korea_1.py`
-- `build_korea_2.py`
-- `build_korea_3.py`
-- `build_korea_4.py`
-- `build_korea_5.py`
-- `build_latam_2.py`
-- `build_latam_3.py`
-- `build_latam_4.py`
-- `build_latam_5.py`
-- `build_latam_6.py`
-- `build_latam_7.py`
-- `build_mena_1.py`
-- `build_mena_2.py`
-- `build_mena_3.py`
-- `build_mena_4.py`
-- `build_mena_5.py`
-- `build_mena_6.py`
-- `build_pacific_1.py`
-- `build_pacific_2.py`
-- `build_pacific_3.py`
-- `build_pacific_4.py`
-- `build_sea_1.py`
-- `build_sea_2.py`
-- `build_sea_3.py`
-- `build_sea_4.py`
-- `build_south_asia_1.py`
-- `build_south_asia_2.py`
-- `build_south_asia_3.py`
-- `build_south_asia_4.py`
-- `build_south_asia_5.py`
-- `build_south_asia_6.py`
-- `build_south_asia_7.py`
-- `build_ssa_central_1.py`
-- `build_ssa_central_2.py`
-- `build_ssa_central_3.py`
-- `build_ssa_central_4.py`
-- `build_ssa_central_5.py`
-- `build_ssa_central_6.py`
-- `build_ssa_central_7.py`
-- `build_ssa_east_1.py`
-- `build_ssa_east_2.py`
-- `build_ssa_east_3.py`
-- `build_ssa_east_4.py`
-- `build_ssa_east_5.py`
-- `build_ssa_sahel_1.py`
-- `build_ssa_sahel_2.py`
-- `build_ssa_sahel_3.py`
-- `build_ssa_sahel_4.py`
-- `build_ssa_south_1.py`
-- `build_ssa_south_2.py`
-- `build_ssa_south_3.py`
-- `build_ssa_south_4.py`
-- `build_ssa_south_5.py`
-- `build_ssa_south_6.py`
-- `build_ssa_south_7.py`
-- `build_ssa_west_1.py`
-- `build_ssa_west_2.py`
-- `build_ssa_west_3.py`
-- `build_ssa_west_4.py`
-- `build_ssa_west_5.py`
-- `build_ssa_west_6.py`
-- `build_ssa_west_7.py`
+- `build\build_capstone.py`
+- `build\build_carib_1.py`
+- `build\build_carib_2.py`
+- `build\build_carib_3.py`
+- `build\build_carib_4.py`
+- `build\build_casia_1.py`
+- `build\build_casia_2.py`
+- `build\build_casia_3.py`
+- `build\build_casia_4.py`
+- `build\build_china_1.py`
+- `build\build_china_2.py`
+- `build\build_china_3.py`
+- `build\build_china_4.py`
+- `build\build_china_5.py`
+- `build\build_japan_1.py`
+- `build\build_japan_2.py`
+- `build\build_japan_3.py`
+- `build\build_japan_4.py`
+- `build\build_japan_5.py`
+- `build\build_jewish_1.py`
+- `build\build_jewish_2.py`
+- `build\build_jewish_3.py`
+- `build\build_jewish_4.py`
+- `build\build_korea_1.py`
+- `build\build_korea_2.py`
+- `build\build_korea_3.py`
+- `build\build_korea_4.py`
+- `build\build_korea_5.py`
+- `build\build_latam_2.py`
+- `build\build_latam_3.py`
+- `build\build_latam_4.py`
+- `build\build_latam_5.py`
+- `build\build_latam_6.py`
+- `build\build_latam_7.py`
+- `build\build_mena_1.py`
+- `build\build_mena_2.py`
+- `build\build_mena_3.py`
+- `build\build_mena_4.py`
+- `build\build_mena_5.py`
+- `build\build_mena_6.py`
+- `build\build_pacific_1.py`
+- `build\build_pacific_2.py`
+- `build\build_pacific_3.py`
+- `build\build_pacific_4.py`
+- `build\build_sea_1.py`
+- `build\build_sea_2.py`
+- `build\build_sea_3.py`
+- `build\build_sea_4.py`
+- `build\build_south_asia_1.py`
+- `build\build_south_asia_2.py`
+- `build\build_south_asia_3.py`
+- `build\build_south_asia_4.py`
+- `build\build_south_asia_5.py`
+- `build\build_south_asia_6.py`
+- `build\build_south_asia_7.py`
+- `build\build_ssa_central_1.py`
+- `build\build_ssa_central_2.py`
+- `build\build_ssa_central_3.py`
+- `build\build_ssa_central_4.py`
+- `build\build_ssa_central_5.py`
+- `build\build_ssa_central_6.py`
+- `build\build_ssa_central_7.py`
+- `build\build_ssa_east_1.py`
+- `build\build_ssa_east_2.py`
+- `build\build_ssa_east_3.py`
+- `build\build_ssa_east_4.py`
+- `build\build_ssa_east_5.py`
+- `build\build_ssa_sahel_1.py`
+- `build\build_ssa_sahel_2.py`
+- `build\build_ssa_sahel_3.py`
+- `build\build_ssa_sahel_4.py`
+- `build\build_ssa_south_1.py`
+- `build\build_ssa_south_2.py`
+- `build\build_ssa_south_3.py`
+- `build\build_ssa_south_4.py`
+- `build\build_ssa_south_5.py`
+- `build\build_ssa_south_6.py`
+- `build\build_ssa_south_7.py`
+- `build\build_ssa_west_1.py`
+- `build\build_ssa_west_2.py`
+- `build\build_ssa_west_3.py`
+- `build\build_ssa_west_4.py`
+- `build\build_ssa_west_5.py`
+- `build\build_ssa_west_6.py`
+- `build\build_ssa_west_7.py`
 
 </details>
 

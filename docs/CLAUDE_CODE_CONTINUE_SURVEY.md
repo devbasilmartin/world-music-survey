@@ -1,5 +1,10 @@
 # Claude Code — Continue the World Music Survey (COLD-START RUNBOOK)
 
+> **Repo layout changed (2026-11-28).** The corpus now lives in `survey/` and the build scripts in
+> `survey/build/`; this runbook and the roadmaps live in `docs/`. Paths below were written for the
+> old flat layout. Run build scripts from inside `survey/` (`python build/build_<stem>.py`) so they
+> write their output there, and run the validator from anywhere with `python tools/validate.py`.
+
 You are one iteration of an **unattended, self-re-arming loop**. Each firing is a **fresh session
 with zero prior context** — everything you need is in this repo. Your job: build **exactly ONE
 installment**, push it, then **re-arm the loop** so the next fresh session builds the next one.

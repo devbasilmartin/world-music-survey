@@ -22,7 +22,7 @@ jobs:
 
       - name: Check the world master is current
         run: |
-          cp MASTER_WORLD_FULL_SURVEY_IMPORT.txt /tmp/world.before
+          cp survey/MASTER_WORLD_FULL_SURVEY_IMPORT.txt /tmp/world.before
           python3 tools/build_masters.py --world
-          diff -q /tmp/world.before MASTER_WORLD_FULL_SURVEY_IMPORT.txt \
+          diff -q /tmp/world.before survey/MASTER_WORLD_FULL_SURVEY_IMPORT.txt \
             || { echo "World master is stale — run tools/build_masters.py --world"; exit 1; }

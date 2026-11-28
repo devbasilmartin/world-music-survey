@@ -23,6 +23,8 @@ from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from surveylib import (  # noqa: E402
+    SURVEY_DIR,
+    enter_survey_dir,
     KNOWN_MULTI_SEP_TITLES,
     NAVIGATIONAL_RE,
     norm_pair,
@@ -248,6 +250,9 @@ def main():
     g.add_argument("--file", metavar="PATH", help="check one import file")
     ap.add_argument("--strict", action="store_true", help="treat warnings as errors")
     args = ap.parse_args()
+    if args.file:
+        args.file = os.path.relpath(os.path.abspath(args.file), SURVEY_DIR)
+    enter_survey_dir()
 
     if args.all:
         run_all()

@@ -33,7 +33,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from surveylib import NAVIGATIONAL_RE, norm_pair, norm_title, read_entries, same_recording  # noqa: E402
+from surveylib import NAVIGATIONAL_RE, enter_survey_dir, norm_pair, norm_title, read_entries, same_recording  # noqa: E402
 
 # Regions in build order. The world master resolves cross-region duplicates in
 # favour of whichever region appears first here.
@@ -214,6 +214,9 @@ def main():
     ap.add_argument("--out", metavar="PATH")
     ap.add_argument("--world", action="store_true")
     args = ap.parse_args()
+    if args.out:
+        args.out = os.path.abspath(args.out)
+    enter_survey_dir()
     if args.region:
         if not args.out:
             ap.error("--region requires --out")
