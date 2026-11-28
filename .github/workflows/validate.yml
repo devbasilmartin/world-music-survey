@@ -26,3 +26,11 @@ jobs:
           python3 tools/build_masters.py --world
           diff -q /tmp/world.before survey/MASTER_WORLD_FULL_SURVEY_IMPORT.txt \
             || { echo "World master is stale — run tools/build_masters.py --world"; exit 1; }
+
+      - name: Check the track exports are current
+        run: python3 tools/export_tracks.py --check
+
+      - name: Run the tool tests
+        run: |
+          python3 -m pip install pytest
+          python3 -m pytest tools/tests -q
