@@ -172,6 +172,8 @@ namespace WorldMusicSurvey.Data.Migrations
 
                     b.HasIndex("Artist");
 
+                    b.HasIndex("Title");
+
                     b.HasIndex("SectionId", "LineNumber")
                         .IsUnique();
 
