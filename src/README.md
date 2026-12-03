@@ -1,10 +1,11 @@
-# World Music Survey — database and seed loader
+# World Music Survey — database, seed loader and API
 
 .NET 10 solution that puts the survey into SQL Server.
 
 | Project | What it is |
 |---|---|
-| `WorldMusicSurvey.Data` | EF Core model (`Regions` → `Installments` → `Sections` → `Tracks`) and migrations. The API will reuse it. |
+| `WorldMusicSurvey.Data` | EF Core model (`Regions` → `Installments` → `Sections` → `Tracks`) and migrations. The seed loader and API share it. |
+| `WorldMusicSurvey.Api` | Read-only ASP.NET Core Web API over the same model. |
 | `WorldMusicSurvey.Seed` | Console app that applies migrations and upserts `survey/tracks.json`. Safe to re-run. |
 | `WorldMusicSurvey.Tests` | xUnit tests, run against SQLite in memory. |
 
@@ -27,6 +28,28 @@ dotnet user-secrets set "ConnectionStrings:Survey" "<connection string>" --proje
 
 The environment variable `ConnectionStrings__Survey` or the argument
 `--ConnectionStrings:Survey "<connection string>"` also work.
+
+## Run the API
+
+Fill the database with the loader first (it also applies new migrations), then:
+
+```powershell
+dotnet run --project src/WorldMusicSurvey.Api
+```
+
+Swagger UI is at <http://localhost:5080/swagger>. The connection string is overridden
+the same way as the loader's, with `--project src/WorldMusicSurvey.Api`.
+
+| Endpoint | Returns |
+|---|---|
+| `GET /api/regions` | Regions with track counts |
+| `GET /api/regions/{stem}` | One region with its installments and sections |
+| `GET /api/regions/{stem}/playlist` | Plain text, one `Title - Artist` line per track |
+| `GET /api/tracks?region=&era=&installmentId=&page=&pageSize=` | Filtered, paged tracks (`pageSize` up to 200) |
+| `GET /api/search?q=&page=&pageSize=` | Tracks whose title, artist, section title or intro contains `q` |
+
+Browser calls are allowed from `http://localhost:4200` (the Angular dev server);
+change the list under `Cors:Origins`.
 
 ## Tests and migrations
 
