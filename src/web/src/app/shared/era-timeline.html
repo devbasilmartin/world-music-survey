@@ -1,0 +1,40 @@
+@if (layout().dated.length) {
+  <div class="axis" aria-hidden="true">
+    @for (tick of layout().ticks; track tick.year) {
+      <span [style.left.%]="tick.left">{{ tick.year }}</span>
+    }
+  </div>
+  <ol class="rows">
+    @for (row of layout().dated; track row.item.id) {
+      <li>
+        <a [routerLink]="[]" [fragment]="'installment-' + row.item.id">
+          <span class="name">{{ eraName(row.item.era) }}</span>
+          <span class="years">{{ yearLabel(row.item) }}</span>
+          <span class="lane" aria-hidden="true">
+            <span
+              class="bar"
+              [class.open-start]="row.span.openStart"
+              [class.ongoing]="row.span.ongoing"
+              [style.left.%]="row.span.left"
+              [style.width.%]="row.span.width"
+            ></span>
+          </span>
+        </a>
+      </li>
+    }
+  </ol>
+}
+@if (layout().undated.length) {
+  <div class="undated">
+    <h3>{{ layout().dated.length ? 'Not on the timeline yet' : 'No dates recorded yet' }}</h3>
+    <ul>
+      @for (item of layout().undated; track item.id) {
+        <li>
+          <a class="button" [routerLink]="[]" [fragment]="'installment-' + item.id">{{
+            eraName(item.era)
+          }}</a>
+        </li>
+      }
+    </ul>
+  </div>
+}
