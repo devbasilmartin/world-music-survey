@@ -44,10 +44,10 @@ jobs:
         with:
           global-json-file: global.json
 
-      - name: Build the solution
+      - name: Build the solution (data library, seed loader, API, tests)
         run: dotnet build src/WorldMusicSurvey.slnx -c Release
 
-      - name: Run the .NET tests
+      - name: Run the .NET tests (loader and API)
         run: dotnet test src/WorldMusicSurvey.slnx -c Release --no-build
 
       - name: Check the EF model matches the migrations

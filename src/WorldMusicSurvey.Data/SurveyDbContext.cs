@@ -44,6 +44,7 @@ public class SurveyDbContext(DbContextOptions<SurveyDbContext> options) : DbCont
             e.Property(x => x.Artist).HasMaxLength(256);
             e.HasIndex(x => new { x.SectionId, x.LineNumber }).IsUnique();
             e.HasIndex(x => x.Artist);
+            e.HasIndex(x => x.Title); // search results are sorted by title
             e.HasOne(x => x.Section).WithMany(x => x.Tracks)
                 .HasForeignKey(x => x.SectionId).OnDelete(DeleteBehavior.Restrict);
         });
