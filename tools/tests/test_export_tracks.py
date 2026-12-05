@@ -121,3 +121,26 @@ def test_whole_corpus_exports_every_installment():
     assert len(rows) > 5000
     assert all(r["source_file"].startswith("survey/") for r in rows)
     assert all(r["title"] for r in rows)
+
+
+@pytest.mark.parametrize("title, years", [
+    ("Installment 2: The Baroque (c. 1600-1750)", (1600, 1750)),
+    ("Medieval & Renaissance (c. 800-1600)", (800, 1600)),
+    ("The Deep Middle (1890-1960)", (1890, 1960)),
+    ("The 1960s, Strand by Strand", (1960, 1969)),
+    ("European Pop & Rock, 1950s-1970s", (1950, 1979)),
+    ("European Pop, 1980s-Present (bringing it home)", (1980, None)),
+    ("The Modern Era (c. 2000-present)", (2000, None)),
+    ("Indigenous Roots (pre-1500 to c. 1800)", (None, 1800)),
+    ("Early Era (pre-1890), EXPANDED", (None, 1890)),
+    ("Installment 1: Gamelan & the Island Classical Traditions", (None, None)),
+    ("The 20th-Century Crooner & Film Era", (None, None)),
+])
+def test_parse_years(title, years):
+    assert ex.parse_years(title) == years
+
+
+def test_year_overrides_are_read_from_the_corrections_file(tmp_path):
+    path = write(tmp_path, "y.json", '{"survey/a.md": {"start_year": 1200}}')
+    assert ex.load_year_overrides(path) == {"survey/a.md": (1200, None)}
+    assert ex.load_year_overrides(str(tmp_path / "missing.json")) == {}

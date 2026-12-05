@@ -15,7 +15,9 @@ public sealed record TrackRow(
     [property: JsonPropertyName("artist")] string Artist,
     [property: JsonPropertyName("is_traditional")] bool IsTraditional,
     [property: JsonPropertyName("source_file")] string SourceFile,
-    [property: JsonPropertyName("line_number")] int LineNumber);
+    [property: JsonPropertyName("line_number")] int LineNumber,
+    [property: JsonPropertyName("start_year")] int? StartYear = null,
+    [property: JsonPropertyName("end_year")] int? EndYear = null);
 
 public static class TrackRowReader
 {

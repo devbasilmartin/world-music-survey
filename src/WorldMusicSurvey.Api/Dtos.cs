@@ -4,7 +4,9 @@ public record RegionSummaryDto(string Stem, string Label, int SortOrder, int Tra
 
 public record RegionDetailDto(string Stem, string Label, int SortOrder, IReadOnlyList<InstallmentDto> Installments);
 
-public record InstallmentDto(int Id, int Number, string Era, IReadOnlyList<SectionDto> Sections);
+/// <summary>StartYear alone means up to the present; EndYear alone means before that year.</summary>
+public record InstallmentDto(
+    int Id, int Number, string Era, int? StartYear, int? EndYear, IReadOnlyList<SectionDto> Sections);
 
 public record SectionDto(int Id, string Title, string Intro, int SortOrder, int TrackCount);
 
