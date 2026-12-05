@@ -14,11 +14,13 @@ that shows off C#/.NET, Angular, SQL Server and Azure.
   Azure SQL for the database), deployed by GitHub Actions.
 
 ## Steps
-1. Repo cleanup: folders, README, license. *(done in this branch)*
-2. `tracks.json` / `tracks.csv` export from the Python tools, with tests.
-3. Database schema and a seed loader.
-4. ASP.NET Core API with tests.
-5. Angular front end.
-6. Azure deployment and a live demo link plus screenshot in the README.
+Open work is tracked in [GitHub Issues](https://github.com/devbasilmartin/world-music-survey/issues).
+
+1. Repo cleanup: folders, README, license. *(done)*
+2. `tracks.json` / `tracks.csv` export from the Python tools, with tests. *(done)*
+3. Database schema and a seed loader. *(done)*
+4. ASP.NET Core API with tests. *(done)*
+5. Angular front end. ([#5](https://github.com/devbasilmartin/world-music-survey/issues/5))
+6. Azure deployment and a live demo link plus screenshot in the README. ([#6](https://github.com/devbasilmartin/world-music-survey/issues/6))
 
 The content and tooling backlog from the survey phase is in `docs/FUTURE_ROADMAP.md`.
