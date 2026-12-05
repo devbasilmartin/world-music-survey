@@ -9,8 +9,11 @@ layer we can represent through to today, weaving **art music + folk/traditional 
 one chronological narrative. Each installment is delivered twice — as something you read, and as
 something you listen to.
 
-**What's next:** this corpus is becoming a full-stack web app — an **ASP.NET Core (.NET 10) API**
-over **SQL Server**, an **Angular** front end, hosted on **Azure**. See [`ROADMAP.md`](ROADMAP.md).
+**The web app:** this corpus is also a full-stack app — an **ASP.NET Core (.NET 10) API** over
+**SQL Server** with an **Angular** front end ([how to run it](src/README.md)). Hosting on **Azure**
+is next; see [`ROADMAP.md`](ROADMAP.md).
+
+![The Europe page of the web app, with its era timeline drawn to scale](docs/images/web-timeline.jpg)
 
 **About this project.** I designed and directed this as a data pipeline: an automated loop of AI
 sessions generated each installment from Python build scripts, and a validation tool and CI checks
