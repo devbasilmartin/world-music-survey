@@ -1,1 +1,49 @@
-{}
+{
+  "survey/american_music_MINSTRELSY_restored.md": {
+    "start_year": 1828,
+    "end_year": 1879,
+    "source": "From Rice's 'Jump Jim Crow' (1828) to the latest song listed (James Bland, 1879). https://en.wikipedia.org/wiki/Minstrel_show"
+  },
+  "survey/carib_music_2_JAMAICA_SKA_REGGAE_DUB.md": {
+    "start_year": 1960,
+    "end_year": 1980,
+    "source": "Ska (early 1960s), rocksteady, reggae and dub, ending where dancehall (installment 4) takes over. https://en.wikipedia.org/wiki/Reggae_genres"
+  },
+  "survey/carib_music_4_DANCEHALL_REGGAETON_MODERN.md": {
+    "start_year": 1980,
+    "source": "The text dates dancehall to the early 1980s and runs to the present. https://en.wikipedia.org/wiki/Dancehall"
+  },
+  "survey/capstone_music_GLOBAL_FUSION.md": {
+    "start_year": 1980,
+    "source": "The late-20th and 21st century world-music story the text ties to WOMAD, which began in 1980. https://realworldrecords.com/features/womad/womad-giving-the-world-back-to-the-world/"
+  },
+  "survey/china_music_1_CLASSICAL_FOLK_ROOTS.md": {
+    "end_year": 1900,
+    "source": "The text calls this the deep pre-modern tradition before the 20th-century upheavals. https://en.wikipedia.org/wiki/Peking_opera"
+  },
+  "survey/japan_music_1_CLASSICAL_TRADITIONAL_ROOTS.md": {
+    "end_year": 1868,
+    "source": "The text calls this the pre-modern foundation before Meiji Westernization; the Meiji Restoration was 1868. https://en.wikipedia.org/wiki/Meiji_Restoration"
+  },
+  "survey/korea_music_1_CLASSICAL_FOLK_ROOTS_GUGAK.md": {
+    "end_year": 1900,
+    "source": "The text calls this the pre-modern roots before the 20th century of occupation, war and K-pop. https://en.wikipedia.org/wiki/Korea_under_Japanese_rule"
+  },
+  "survey/sea_music_3_CROONER_FILM_ERA.md": {
+    "start_year": 1940,
+    "end_year": 1975,
+    "source": "A mid-century popular-song era, from 'Bengawan Solo' (1940) to the 1975 break in Saigon and Phnom Penh. https://en.wikipedia.org/wiki/Bengawan_Solo_(song)"
+  },
+  "survey/sea_music_4_MODERN_POP_GLOBAL.md": {
+    "start_year": 1970,
+    "source": "Opens with dangdut, which emerged in the late 1960s and took off in the 1970s, and runs to the present. https://en.wikipedia.org/wiki/Dangdut"
+  },
+  "survey/casia_music_4_SOVIET_MODERN_POP.md": {
+    "start_year": 1922,
+    "source": "The Soviet century (USSR formed 1922) through independence to the present. https://en.wikipedia.org/wiki/Soviet_Union"
+  },
+  "survey/jewish_music_4_MODERN_ISRAEL_DIASPORA.md": {
+    "start_year": 1881,
+    "source": "Opens with Zionist-built Hebrew song; the First Aliyah (Zionist immigration wave) began in 1881. https://en.wikipedia.org/wiki/First_Aliyah"
+  }
+}

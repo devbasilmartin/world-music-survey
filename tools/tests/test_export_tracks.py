@@ -144,3 +144,20 @@ def test_year_overrides_are_read_from_the_corrections_file(tmp_path):
     path = write(tmp_path, "y.json", '{"survey/a.md": {"start_year": 1200}}')
     assert ex.load_year_overrides(path) == {"survey/a.md": (1200, None)}
     assert ex.load_year_overrides(str(tmp_path / "missing.json")) == {}
+
+
+def test_year_overrides_ignore_the_source_note(tmp_path):
+    path = write(tmp_path, "y.json",
+                 '{"survey/a.md": {"start_year": 1985, "source": "why this year"}}')
+    assert ex.load_year_overrides(path) == {"survey/a.md": (1985, None)}
+
+
+def test_committed_year_overrides_are_sourced_and_ordered():
+    path = os.path.join(os.path.dirname(__file__), "..", "..", "survey", ex.YEARS_FILE)
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    for name, entry in data.items():
+        assert entry.get("source", "").strip(), name
+        start, end = entry.get("start_year"), entry.get("end_year")
+        assert start is not None or end is not None, name
+        assert start is None or end is None or start < end, name
