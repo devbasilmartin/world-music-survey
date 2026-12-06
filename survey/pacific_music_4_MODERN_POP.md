@@ -47,7 +47,7 @@ Maori artists built a vibrant modern scene and a flowering of te reo Maori (lang
 New Zealand's Pacific and Maori artists produced global and national hits: OMC's 'How Bizarre' became a worldwide smash, Che Fu blended soul and reggae, Bic Runga sang exquisite pop, and Six60 grew into one of the biggest bands in the Southern Hemisphere. Stan Walker carries a powerful Maori-Pasifika voice.
 
 - How Bizarre — OMC
-- Sweet Disposition (the Aotearoa pop era) — Bic Runga
+- Sway (the Aotearoa pop era) — Bic Runga
 - Don't Forget Your Roots — Six60
 - Che Fu (the NZ soul-reggae voice) — (Traditional)
 - Stan Walker (the Maori-Pasifika star) — (Traditional)

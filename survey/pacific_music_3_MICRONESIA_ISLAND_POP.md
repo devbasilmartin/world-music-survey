@@ -7,7 +7,7 @@ This installment covers MICRONESIA -- the thousands of small islands of the nort
 Micronesia's island cultures keep vibrant traditions of group chant and the STICK DANCE (the Marshallese and Yapese stick dances, the beating sticks marking intricate rhythm), alongside the chants that once encoded the astonishing wayfinding knowledge of the Pacific navigators who settled these tiny, scattered atolls.
 
 - Micronesian chant & group song — (Traditional)
-- The stick dance (the Marshallese & Yapese bwebwenato) — (Traditional)
+- The stick dance (the Marshallese jobwa & Yapese stick dances) — (Traditional)
 - Navigation chant (the wayfinders' songs) — (Traditional)
 - The atoll cultures of Micronesia (chant & dance) — (Traditional)
 

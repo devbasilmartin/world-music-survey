@@ -3,7 +3,7 @@
 Auto-generated inventory of every file in the corpus. Regenerate with
 `tools/build_manifest.py`; CI fails if it drifts.
 
-Generated: 2026-11-28
+Generated: 2026-12-06
 
 ---
 
@@ -84,8 +84,8 @@ Generated: 2026-11-28
 - `european_music_2_BAROQUE.md` + `european_music_2_BAROQUE_IMPORT.txt` — 40 tracks
 - `european_music_3_CLASSICAL.md` + `european_music_3_CLASSICAL_IMPORT.txt` — 37 tracks
 - `european_music_4_ROMANTIC_pt1.md` + `european_music_4_ROMANTIC_pt1_IMPORT.txt` — 54 tracks
-- `european_music_5_ROMANTIC_pt2.md` + `european_music_5_ROMANTIC_pt2_IMPORT.txt` — 41 tracks
-- `european_music_6_MODERNISM_POP.md` + `european_music_6_MODERNISM_POP_IMPORT.txt` — 45 tracks
+- `european_music_5_ROMANTIC_pt2.md` + `european_music_5_ROMANTIC_pt2_IMPORT.txt` — 38 tracks
+- `european_music_6_MODERNISM_POP.md` + `european_music_6_MODERNISM_POP_IMPORT.txt` — 48 tracks
 - `european_music_7_POSTWAR_ARTMUSIC.md` + `european_music_7_POSTWAR_ARTMUSIC_IMPORT.txt` — 31 tracks
 - `european_music_8_POP_ROCK_50s70s.md` + `european_music_8_POP_ROCK_50s70s_IMPORT.txt` — 50 tracks
 - `european_music_9_POP_80s_NOW.md` + `european_music_9_POP_80s_NOW_IMPORT.txt` — 59 tracks
@@ -107,8 +107,8 @@ Generated: 2026-11-28
 - `ssa_west_music_3_HIGHLIFE_GOLDEN_AGE.md` + `ssa_west_music_3_HIGHLIFE_GOLDEN_AGE_IMPORT.txt` — 30 tracks
 - `ssa_west_music_4_JUJU_FUJI_GUITARPOP.md` + `ssa_west_music_4_JUJU_FUJI_GUITARPOP_IMPORT.txt` — 30 tracks
 - `ssa_west_music_5_AFROBEAT_AFROFUNK.md` + `ssa_west_music_5_AFROBEAT_AFROFUNK_IMPORT.txt` — 36 tracks
-- `ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md` + `ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC_IMPORT.txt` — 39 tracks
-- `ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md` + `ssa_west_music_7_MODERN_AFROBEATS_GLOBAL_IMPORT.txt` — 45 tracks
+- `ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md` + `ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC_IMPORT.txt` — 35 tracks
+- `ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md` + `ssa_west_music_7_MODERN_AFROBEATS_GLOBAL_IMPORT.txt` — 49 tracks
 
 ### Sub-Saharan Africa: Southern
 

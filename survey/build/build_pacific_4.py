@@ -88,7 +88,7 @@ SECTIONS = [
         "Maori-Pasifika voice.",
         [
             ("How Bizarre", "OMC"),
-            ("Sweet Disposition (the Aotearoa pop era)", "Bic Runga"),
+            ("Sway (the Aotearoa pop era)", "Bic Runga"),
             ("Don't Forget Your Roots", "Six60"),
             ("Che Fu (the NZ soul-reggae voice)", None),
             ("Stan Walker (the Maori-Pasifika star)", None),

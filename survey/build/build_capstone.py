@@ -132,7 +132,7 @@ SECTIONS = [
             ("Playing for Change (Stand By Me around the world)", None),
             ("Paco de Lucia & the flamenco-jazz nexus", None),
             ("Jazz meets the world (the century-long fusion)", None),
-            ("The guitar summit (de Lucia, McLaughlin & Corea)", None),
+            ("The guitar summit (McLaughlin, Di Meola & de Lucia)", None),
             ("The world-classical crossover (the concert-hall meeting)", None),
         ],
     ),

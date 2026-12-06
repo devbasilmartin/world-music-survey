@@ -78,7 +78,7 @@ Jazz and Western classical music were world music's great meeting-grounds: Paco 
 - Playing for Change (Stand By Me around the world) — (Traditional)
 - Paco de Lucia & the flamenco-jazz nexus — (Traditional)
 - Jazz meets the world (the century-long fusion) — (Traditional)
-- The guitar summit (de Lucia, McLaughlin & Corea) — (Traditional)
+- The guitar summit (McLaughlin, Di Meola & de Lucia) — (Traditional)
 - The world-classical crossover (the concert-hall meeting) — (Traditional)
 
 ## ONE CONNECTED WORLD: THE GRAND FINALE

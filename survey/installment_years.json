@@ -45,5 +45,26 @@
   "survey/jewish_music_4_MODERN_ISRAEL_DIASPORA.md": {
     "start_year": 1881,
     "source": "Opens with Zionist-built Hebrew song; the First Aliyah (Zionist immigration wave) began in 1881. https://en.wikipedia.org/wiki/First_Aliyah"
+  },
+  "survey/american_music_2020s_DEEP.md": {
+    "start_year": 2020,
+    "source": "The text opens 'The present' and its newest songs are from 2024, so it runs to the present, not to 2029 (a decade title). https://en.wikipedia.org/wiki/2020s_in_music"
+  },
+  "survey/ssa_central_music_6_ANGOLA_CAMEROON_MAKOSSA_BIKUTSI.md": {
+    "end_year": 2000,
+    "source": "Ngola Ritmos, the semba pioneers, formed in 1947 and bikutsi was first recorded in the 1940s; semba and bikutsi are older, living traditions, so no start year is given. https://en.wikipedia.org/wiki/Ngola_Ritmos https://en.wikipedia.org/wiki/Bikutsi"
+  },
+  "survey/ssa_central_music_4_ZAIKO_RUMBA_ROCK.md": {
+    "start_year": 1969,
+    "end_year": 1980,
+    "source": "Zaiko Langa Langa was founded on 24 December 1969, and the text's own section heading starts at c. 1969. https://en.wikipedia.org/wiki/Zaiko_Langa_Langa"
+  },
+  "survey/south_asia_music_7_MODERN_GLOBAL_WIDER_SOUTH_ASIA.md": {
+    "start_year": 1980,
+    "source": "Three sections start before 2010: Pakistan c. 1980 (Nazia Hassan's 'Aap Jaisa Koi', 1980), Bangladesh c. 1972, diaspora c. 1990. https://en.wikipedia.org/wiki/Nazia_Hassan"
+  },
+  "survey/mena_music_6_MODERN_PANARAB_MIZRAHI_TODAY.md": {
+    "start_year": 1980,
+    "source": "The Mizrahi section is headed c. 1980-present; its works are Ofra Haza's 'Im Nin'alu' (1984) and Zohar Argov (career 1977-87). Lower confidence: one section sets this. https://en.wikipedia.org/wiki/Im_Nin%27alu https://en.wikipedia.org/wiki/Zohar_Argov"
   }
 }
