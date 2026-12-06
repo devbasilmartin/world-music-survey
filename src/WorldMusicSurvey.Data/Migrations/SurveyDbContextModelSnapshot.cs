@@ -33,6 +33,9 @@ namespace WorldMusicSurvey.Data.Migrations
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("datetime2");
 
+                    b.Property<int?>("EndYear")
+                        .HasColumnType("int");
+
                     b.Property<string>("Era")
                         .IsRequired()
                         .HasMaxLength(128)
@@ -48,6 +51,9 @@ namespace WorldMusicSurvey.Data.Migrations
                         .IsRequired()
                         .HasMaxLength(256)
                         .HasColumnType("nvarchar(256)");
+
+                    b.Property<int?>("StartYear")
+                        .HasColumnType("int");
 
                     b.Property<DateTime>("UpdatedAt")
                         .HasColumnType("datetime2");

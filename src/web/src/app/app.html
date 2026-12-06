@@ -1,0 +1,15 @@
+<header class="site-header">
+  <a class="brand" routerLink="/">World Music Survey</a>
+  <nav aria-label="Main">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+      >Regions</a
+    >
+    <a routerLink="/search" routerLinkActive="active">Search</a>
+    <a routerLink="/playlist" routerLinkActive="active">Playlists</a>
+  </nav>
+</header>
+<main><router-outlet /></main>
+<footer>
+  Angular · ASP.NET Core · SQL Server ·
+  <a href="https://github.com/devbasilmartin/world-music-survey">Source on GitHub</a>
+</footer>

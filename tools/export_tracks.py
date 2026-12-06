@@ -9,6 +9,13 @@ live), turns every "- Title — Artist" line into a row, and writes:
 
 These are the data source for the SQL seed loader.
 
+start_year and end_year come from the years in the narrative's "# " title, e.g.
+"(c. 1600-1750)". Both are empty for an undated installment; a start alone means
+it runs to the present; an end alone means "before that year". To date or correct
+an installment, add it to survey/installment_years.json, which wins over the title:
+
+    {"survey/<file>.md": {"start_year": 1600, "end_year": 1750}}
+
 Each narrative row is cross-checked against the matching _IMPORT.txt. A
 traditional entry should appear there as the bare title, anything else as
 "Title - Artist". Differences are printed, never silently fixed: the narrative
@@ -34,11 +41,12 @@ from surveylib import enter_survey_dir, read_entries, split_entry  # noqa: E402
 
 JSON_OUT = "tracks.json"
 CSV_OUT = "tracks.csv"
+YEARS_FILE = "installment_years.json"
 TRADITIONAL = "(Traditional)"
 SEP = " — "  # em dash between title and artist in the narrative
 
 FIELDS = [
-    "region_stem", "region_label", "installment_number", "era",
+    "region_stem", "region_label", "installment_number", "era", "start_year", "end_year",
     "section_title", "section_intro", "title", "artist", "is_traditional",
     "source_file", "line_number",
 ]
@@ -57,6 +65,44 @@ def installment_info(stem, import_path, position):
     if m:
         return int(m.group(1)), m.group(2)
     return position, rest
+
+
+_RANGE = re.compile(
+    r"(pre-)?\b(\d{3,4})s?\s*(?:-|–|\bto\b)\s*(?:c\.\s*)?(?:(\d{4})(s)?|present\b|now\b)",
+    re.IGNORECASE)
+_BEFORE = re.compile(r"\bpre-(\d{4})\b", re.IGNORECASE)
+_DECADE = re.compile(r"\b(\d{3}0)s\b")
+
+
+def parse_years(title):
+    """(start year, end year) stated in an installment title; None where unstated."""
+    m = _RANGE.search(title)
+    if m:
+        before, start, end, end_is_decade = m.groups()
+        if end:
+            end = int(end) + (9 if end_is_decade else 0)
+        return (None if before else int(start)), end
+    m = _BEFORE.search(title)
+    if m:
+        return None, int(m.group(1))
+    m = _DECADE.search(title)
+    if m:
+        return int(m.group(1)), int(m.group(1)) + 9
+    return None, None
+
+
+def document_title(path):
+    with open(path, encoding="utf-8") as fh:
+        return next((l[2:].strip() for l in fh if l.startswith("# ")), "")
+
+
+def load_year_overrides(path=YEARS_FILE):
+    """{source file: (start, end)} from the hand-maintained corrections file."""
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    return {k: (v.get("start_year"), v.get("end_year")) for k, v in data.items()}
 
 
 def _paragraphs(lines):
@@ -147,6 +193,8 @@ def export_all():
     """All rows for every installment in build order, plus cross-check problems."""
     enter_survey_dir()
     rows, problems = [], []
+    overrides = load_year_overrides()
+    unused = set(overrides)
     for label, stem in BUILD_ORDER:
         for pos, import_path in enumerate(region_files(stem), 1):
             number, era = installment_info(stem, import_path, pos)
@@ -154,6 +202,9 @@ def export_all():
             if not os.path.exists(md):
                 problems.append(f"narrative missing: {md}")
                 continue
+            source = f"survey/{md}".replace("\\", "/")
+            unused.discard(source)
+            start, end = overrides.get(source) or parse_years(document_title(md))
             file_rows = parse_markdown(md)
             problems += cross_check(file_rows, import_path)
             for r in file_rows:
@@ -162,10 +213,13 @@ def export_all():
                     "region_label": label,
                     "installment_number": number,
                     "era": era,
+                    "start_year": start,
+                    "end_year": end,
                     **{k: r[k] for k in ("section_title", "section_intro", "title", "artist", "is_traditional")},
-                    "source_file": f"survey/{md}".replace("\\", "/"),
+                    "source_file": source,
                     "line_number": r["line_number"],
                 })
+    problems += [f"{YEARS_FILE}: no installment named {k}" for k in sorted(unused)]
     return rows, problems
 
 

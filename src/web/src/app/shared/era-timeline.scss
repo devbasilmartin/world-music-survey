@@ -1,0 +1,76 @@
+:host {
+  display: block;
+}
+.axis {
+  position: relative;
+  height: 1.4rem;
+  margin: 0 2.25rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+  span {
+    position: absolute;
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+}
+ol,
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rows a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.25rem 0.75rem;
+  margin: 0 1rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  color: inherit;
+  text-decoration: none;
+  &:hover,
+  &:focus-visible {
+    background: var(--accent-soft);
+  }
+}
+.name {
+  font-weight: 600;
+}
+.years {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.lane {
+  grid-column: 1 / -1;
+  position: relative;
+  height: 0.6rem;
+  border-radius: 1rem;
+  background: var(--line);
+}
+.bar {
+  position: absolute;
+  inset-block: 0;
+  min-width: 0.4rem;
+  border-radius: 1rem;
+  background: var(--accent);
+}
+.open-start {
+  background: linear-gradient(to right, transparent, var(--accent));
+}
+.ongoing {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.undated {
+  padding: 0 1.25rem;
+  h3 {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}

@@ -27,6 +27,10 @@ public class Installment : AuditedEntity
     public Region Region { get; set; } = null!;
     public int Number { get; set; }
     public required string Era { get; set; }
+    /// <summary>First year covered. Null when unstated or open-ended ("before EndYear").</summary>
+    public int? StartYear { get; set; }
+    /// <summary>Last year covered. Null with a StartYear means up to the present.</summary>
+    public int? EndYear { get; set; }
     /// <summary>Repo-relative path of the narrative .md file. Natural key.</summary>
     public required string SourceFile { get; set; }
     public List<Section> Sections { get; set; } = [];

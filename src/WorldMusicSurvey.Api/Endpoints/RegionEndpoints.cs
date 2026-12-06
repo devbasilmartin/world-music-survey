@@ -36,7 +36,7 @@ public static class RegionEndpoints
                 r.Installments
                     .OrderBy(i => i.Number).ThenBy(i => i.SourceFile)
                     .Select(i => new InstallmentDto(
-                        i.Id, i.Number, i.Era,
+                        i.Id, i.Number, i.Era, i.StartYear, i.EndYear,
                         i.Sections
                             .OrderBy(s => s.SortOrder)
                             .Select(s => new SectionDto(s.Id, s.Title, s.Intro, s.SortOrder, s.Tracks.Count))

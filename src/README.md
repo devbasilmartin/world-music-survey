@@ -51,6 +51,10 @@ the same way as the loader's, with `--project src/WorldMusicSurvey.Api`.
 Browser calls are allowed from `http://localhost:4200` (the Angular dev server);
 change the list under `Cors:Origins`.
 
+## Web front end
+
+The Angular app is in [`web/`](web/README.md).
+
 ## Tests and migrations
 
 ```powershell

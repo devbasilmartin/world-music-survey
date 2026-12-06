@@ -22,13 +22,13 @@ public sealed class ApiFactory : WebApplicationFactory<Program>, IAsyncLifetime
 
     private const string SampleJson = """
         [
-          {"region_stem": "latam_music", "region_label": "Latin America", "installment_number": 3, "era": "RECORDING_GOLDEN_AGE",
+          {"region_stem": "latam_music", "region_label": "Latin America", "installment_number": 3, "era": "RECORDING_GOLDEN_AGE", "start_year": 1900, "end_year": 1940,
            "section_title": "Tango", "section_intro": "Buenos Aires.", "title": "Mi Buenos Aires querido", "artist": "Carlos Gardel",
            "is_traditional": false, "source_file": "survey/latam_music_3_RECORDING_GOLDEN_AGE.md", "line_number": 7},
-          {"region_stem": "latam_music", "region_label": "Latin America", "installment_number": 3, "era": "RECORDING_GOLDEN_AGE",
+          {"region_stem": "latam_music", "region_label": "Latin America", "installment_number": 3, "era": "RECORDING_GOLDEN_AGE", "start_year": 1900, "end_year": 1940,
            "section_title": "Tango", "section_intro": "Buenos Aires.", "title": "La cumparsita", "artist": "",
            "is_traditional": true, "source_file": "survey/latam_music_3_RECORDING_GOLDEN_AGE.md", "line_number": 8},
-          {"region_stem": "latam_music", "region_label": "Latin America", "installment_number": 3, "era": "RECORDING_GOLDEN_AGE",
+          {"region_stem": "latam_music", "region_label": "Latin America", "installment_number": 3, "era": "RECORDING_GOLDEN_AGE", "start_year": 1900, "end_year": 1940,
            "section_title": "Son", "section_intro": "Eastern Cuba, 100% [roots].", "title": "Chan Chan", "artist": "Compay Segundo",
            "is_traditional": false, "source_file": "survey/latam_music_3_RECORDING_GOLDEN_AGE.md", "line_number": 12},
           {"region_stem": "american_music", "region_label": "United States", "installment_number": 1, "era": "INDIGENOUS",
@@ -91,6 +91,16 @@ public sealed class ApiTests(ApiFactory factory) : IClassFixture<ApiFactory>
         Assert.Equal("RECORDING_GOLDEN_AGE", installment.Era);
         Assert.Equal(["Tango", "Son"], installment.Sections.Select(s => s.Title));
         Assert.Equal([2, 1], installment.Sections.Select(s => s.TrackCount));
+    }
+
+    [Fact]
+    public async Task Installment_years_are_returned_and_stay_null_when_undated()
+    {
+        var dated = Assert.Single((await Get<RegionDetailDto>("/api/regions/latam_music")).Installments);
+        var undated = Assert.Single((await Get<RegionDetailDto>("/api/regions/american_music")).Installments);
+
+        Assert.Equal((1900, 1940), (dated.StartYear, dated.EndYear));
+        Assert.Equal((null, null), (undated.StartYear, undated.EndYear));
     }
 
     [Theory]

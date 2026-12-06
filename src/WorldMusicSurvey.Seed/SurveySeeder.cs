@@ -57,7 +57,7 @@ public sealed class SurveySeeder(SurveyDbContext db, TimeProvider clock, Action<
             var regionId = regions[first.RegionStem].Id;
             if (!installments.TryGetValue(g.Key, out var inst))
             {
-                inst = new Installment { SourceFile = g.Key, RegionId = regionId, Number = first.InstallmentNumber, Era = first.Era, CreatedAt = now, UpdatedAt = now };
+                inst = new Installment { SourceFile = g.Key, RegionId = regionId, Number = first.InstallmentNumber, Era = first.Era, StartYear = first.StartYear, EndYear = first.EndYear, CreatedAt = now, UpdatedAt = now };
                 db.Installments.Add(inst);
                 installments[g.Key] = inst;
                 counter.Added++;
@@ -67,6 +67,8 @@ public sealed class SurveySeeder(SurveyDbContext db, TimeProvider clock, Action<
                 inst.RegionId = regionId;
                 inst.Number = first.InstallmentNumber;
                 inst.Era = first.Era;
+                inst.StartYear = first.StartYear;
+                inst.EndYear = first.EndYear;
                 counter.Track(MarkIfChanged(inst, now));
             }
         }
