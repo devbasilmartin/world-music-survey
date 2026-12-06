@@ -60,10 +60,7 @@ The grand Romantic tradition reaches a final flowering: Rachmaninoff's sweeping 
 
 - Piano Concerto No. 2: Opening — Sergei Rachmaninoff
 - Prelude in C-sharp minor — Sergei Rachmaninoff
-- Rhapsody on a Theme of Paganini: Variation 18 — Sergei Rachmaninoff
 - La Boheme: Che gelida manina — Giacomo Puccini
-- Turandot: Nessun dorma — Giacomo Puccini
-- Gianni Schicchi: O mio babbino caro — Giacomo Puccini
 - Pagliacci: Vesti la giubba — Ruggero Leoncavallo
 - Symphony in D minor: Allegro non troppo — Cesar Franck
 

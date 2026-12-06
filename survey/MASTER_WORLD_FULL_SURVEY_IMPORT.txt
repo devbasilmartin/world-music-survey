@@ -1089,10 +1089,7 @@ Don Juan - Richard Strauss
 Der Rosenkavalier: Final Trio - Richard Strauss
 Piano Concerto No. 2: Opening - Sergei Rachmaninoff
 Prelude in C-sharp minor - Sergei Rachmaninoff
-Rhapsody on a Theme of Paganini: Variation 18 - Sergei Rachmaninoff
 La Boheme: Che gelida manina - Giacomo Puccini
-Turandot: Nessun dorma - Giacomo Puccini
-Gianni Schicchi: O mio babbino caro - Giacomo Puccini
 Pagliacci: Vesti la giubba - Ruggero Leoncavallo
 Symphony in D minor: Allegro non troppo - Cesar Franck
 Hava Nagila (Jewish/klezmer traditional)
@@ -1145,6 +1142,9 @@ La Vie en Rose - Edith Piaf
 Non, je ne regrette rien - Edith Piaf
 La Mer - Charles Trenet
 Lili Marleen - Lale Andersen
+Gianni Schicchi: O mio babbino caro - Giacomo Puccini
+Turandot: Nessun dorma - Giacomo Puccini
+Rhapsody on a Theme of Paganini: Variation 18 - Sergei Rachmaninoff
 Quartet for the End of Time: Louange a l'Eternite de Jesus - Olivier Messiaen
 Turangalila-Symphonie: Joie du sang des etoiles - Olivier Messiaen
 Le Marteau sans maitre - Pierre Boulez
@@ -1822,10 +1822,7 @@ Sunshine Day - Osibisa
 Woyaya - Osibisa
 Mandjou - Salif Keita
 Soro (Afriki) - Salif Keita
-Yamore - Salif Keita
-Madan - Salif Keita
 Nou Pas Bouger - Salif Keita
-La Difference - Salif Keita
 Tekere - Salif Keita
 Ye Ke Ye Ke - Mory Kante
 Tama - Mory Kante
@@ -1845,7 +1842,6 @@ Ai Du - Ali Farka Toure
 Diaraby - Ali Farka Toure
 Amandrai - Ali Farka Toure
 Soukora - Ali Farka Toure
-Debe (In the Heart of the Moon) - Ali Farka Toure & Toumani Diabate
 Diaraby Nene - Oumou Sangare
 Saa Magni - Oumou Sangare
 Ah Ndiya - Oumou Sangare
@@ -1865,6 +1861,10 @@ Diana - Daddy Showkey
 Jaga Jaga - Eedris Abdulkareem
 Olufunmi - Styl-Plus
 Yori Yori - Bracket
+Yamore - Salif Keita
+Madan - Salif Keita
+La Difference - Salif Keita
+Debe (In the Heart of the Moon) - Ali Farka Toure & Toumani Diabate
 Do Me - P-Square
 Personally - P-Square
 Chop My Money - P-Square

@@ -22,7 +22,7 @@ FRAMING = (
     "Cross-links run everywhere: Ali Farka to John Lee Hooker and the whole US blues story (the blues "
     "was always partly Malian); the world-music business to Paris and London; and Mande melody back "
     "toward the Caribbean and Latin surveys. Region: named artists are Malian, Senegalese, Guinean, or "
-    "Beninese; foreign duet partners (Neneh Cherry, Cesaria Evora, Ry Cooder) are noted, with the West "
+    "Beninese; foreign duet partners (Neneh Cherry, Ry Cooder) are noted, with the West "
     "African lead credited. Scope calls flagged."
 )
 
@@ -32,15 +32,11 @@ SECTIONS = [
         "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with "
         "the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of "
         "Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an "
-        "outcast twice over; his career is an act of defiance. (Scope note: 'Yamore' is a duet with "
-        "Cape Verde's Cesaria Evora, credited here to Keita.)",
+        "outcast twice over; his career is an act of defiance.",
         [
             ("Mandjou", "Salif Keita"),
             ("Soro (Afriki)", "Salif Keita"),
-            ("Yamore", "Salif Keita"),
-            ("Madan", "Salif Keita"),
             ("Nou Pas Bouger", "Salif Keita"),
-            ("La Difference", "Salif Keita"),
             ("Tekere", "Salif Keita"),
         ],
     ),
@@ -98,7 +94,6 @@ SECTIONS = [
             ("Diaraby", "Ali Farka Toure"),
             ("Amandrai", "Ali Farka Toure"),
             ("Soukora", "Ali Farka Toure"),
-            ("Debe (In the Heart of the Moon)", "Ali Farka Toure & Toumani Diabate"),
         ],
     ),
     (

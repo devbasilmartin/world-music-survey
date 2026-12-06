@@ -205,10 +205,7 @@ Don Juan - Richard Strauss
 Der Rosenkavalier: Final Trio - Richard Strauss
 Piano Concerto No. 2: Opening - Sergei Rachmaninoff
 Prelude in C-sharp minor - Sergei Rachmaninoff
-Rhapsody on a Theme of Paganini: Variation 18 - Sergei Rachmaninoff
 La Boheme: Che gelida manina - Giacomo Puccini
-Turandot: Nessun dorma - Giacomo Puccini
-Gianni Schicchi: O mio babbino caro - Giacomo Puccini
 Pagliacci: Vesti la giubba - Ruggero Leoncavallo
 Symphony in D minor: Allegro non troppo - Cesar Franck
 Hava Nagila (Jewish/klezmer traditional)
@@ -261,6 +258,9 @@ La Vie en Rose - Edith Piaf
 Non, je ne regrette rien - Edith Piaf
 La Mer - Charles Trenet
 Lili Marleen - Lale Andersen
+Gianni Schicchi: O mio babbino caro - Giacomo Puccini
+Turandot: Nessun dorma - Giacomo Puccini
+Rhapsody on a Theme of Paganini: Variation 18 - Sergei Rachmaninoff
 Quartet for the End of Time: Louange a l'Eternite de Jesus - Olivier Messiaen
 Turangalila-Symphonie: Joie du sang des etoiles - Olivier Messiaen
 Le Marteau sans maitre - Pierre Boulez

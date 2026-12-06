@@ -88,3 +88,10 @@ American jazz washes across the Atlantic and Europe reinvents it in its own acce
 - La Mer — Charles Trenet
 - Lili Marleen — Lale Andersen
 
+## LATE-ROMANTIC OPERA & CONCERTO IN THE NEW CENTURY (c. 1918-1934)
+
+Opera and the piano concerto keep their Romantic voice well into the new century. Puccini's Gianni Schicchi (1918) and his unfinished Turandot (premiered 1926, after his death) close the great Italian line, while Rachmaninoff's Rhapsody on a Theme of Paganini (1934) is a late-Romantic concerto written between the wars. (Moved here from Installment 5, whose range ends in 1910.)
+
+- Gianni Schicchi: O mio babbino caro — Giacomo Puccini
+- Turandot: Nessun dorma — Giacomo Puccini
+- Rhapsody on a Theme of Paganini: Variation 18 — Sergei Rachmaninoff

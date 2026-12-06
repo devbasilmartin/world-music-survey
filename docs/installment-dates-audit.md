@@ -17,10 +17,13 @@ Content errors fixed (in the build scripts, narratives, import files, masters an
 "Sweet Disposition" (The Temper Trap) became "Sway" for Bic Runga (the song meant is a guess; "Drive" is the alternative);
 the Marshallese stick dance is "jobwa", not "bwebwenato" (storytelling); the guitar trio is McLaughlin, Di Meola and de Lucia, not Corea.
 
-## Not changed (needs a decision)
+## Entries moved
 
-- `european_music_5_ROMANTIC_pt2` (ends 1910) lists Gianni Schicchi (1918), Turandot (1926) and Rachmaninoff's Paganini Rhapsody (1934): move them to installment 6.
-- `ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC` (1980-2000) lists Keita's Yamore (2002), Madan (2003), La Difference (2009) and Debe (2005).
+- Gianni Schicchi (1918), Turandot (1926) and Rachmaninoff's Paganini Rhapsody (1934) moved from `european_music_5_ROMANTIC_pt2` (ends 1910) to a new section in `european_music_6_MODERNISM_POP`.
+- Keita's Yamore (2002), Madan (2003), La Difference (2009) and the 2005 'Debe' moved from `ssa_west_music_6` (ends 2000) to a new section in `ssa_west_music_7`. Done in the build scripts; 'Tekere' (year unverified) stays.
+
+## Not changed
+
 - `european_music_6_MODERNISM_POP`: operetta heading says c. 1890-1930; range kept.
 - Optional starts: `latam_music_6` 1970, `latam_music_7` 1990, `ssa_east_music_1` empty.
 - About 35 more ranges have a few entries just outside them (a "c." range); kept.

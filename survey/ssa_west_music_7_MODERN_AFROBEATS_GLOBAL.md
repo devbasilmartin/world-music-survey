@@ -13,6 +13,15 @@ Nigeria's new democracy and cheap home studios sparked a pop rebirth. Out of the
 - Olufunmi — Styl-Plus
 - Yori Yori — Bracket
 
+## THE MALIAN ELDERS RETURN: SALIF KEITA & ALI FARKA TOURE (c. 2002-2009)
+
+Two stars of Installment 6 made some of their most admired records after 2000. Salif Keita's 'Yamore' (2002, a duet with Cape Verde's Cesaria Evora, credited here to Keita), 'Madan' (2003) and 'La Difference' (2009) come from his later albums, and Ali Farka Toure and Toumani Diabate's 'Debe' opens their 2005 album In the Heart of the Moon. (Moved here from Installment 6, whose range ends in 2000.)
+
+- Yamore — Salif Keita
+- Madan — Salif Keita
+- La Difference — Salif Keita
+- Debe (In the Heart of the Moon) — Ali Farka Toure & Toumani Diabate
+
 ## P-SQUARE, D'BANJ & THE MO'HITS TAKEOVER (c. 2007-2012)
 
 The late 2000s belonged to the twins P-Square and to the Mo'Hits camp of D'banj and producer Don Jazzy. D'banj's 2011 'Oliver Twist' cracked the UK Top 10 -- the first real sign Afropop could go global -- while 9ice's Yoruba-proverb hip-hop and Wande Coal's silky vocals set templates the next generation would build on.

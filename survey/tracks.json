@@ -19178,56 +19178,11 @@
     "end_year": 1910,
     "section_title": "LATE-ROMANTIC PIANO, CONCERTO & OPERA (c. 1880-1910)",
     "section_intro": "The grand Romantic tradition reaches a final flowering: Rachmaninoff's sweeping piano Romanticism (carried into the 20th century), Grieg and Franck's concerted works, and the rise of Italian 'verismo' opera -- gritty, passionate, real-life drama -- in Puccini and Leoncavallo.",
-    "title": "Rhapsody on a Theme of Paganini: Variation 18",
-    "artist": "Sergei Rachmaninoff",
-    "is_traditional": false,
-    "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 63
-  },
-  {
-    "region_stem": "european_music",
-    "region_label": "Europe",
-    "installment_number": 5,
-    "era": "ROMANTIC_pt2",
-    "start_year": 1860,
-    "end_year": 1910,
-    "section_title": "LATE-ROMANTIC PIANO, CONCERTO & OPERA (c. 1880-1910)",
-    "section_intro": "The grand Romantic tradition reaches a final flowering: Rachmaninoff's sweeping piano Romanticism (carried into the 20th century), Grieg and Franck's concerted works, and the rise of Italian 'verismo' opera -- gritty, passionate, real-life drama -- in Puccini and Leoncavallo.",
     "title": "La Boheme: Che gelida manina",
     "artist": "Giacomo Puccini",
     "is_traditional": false,
     "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 64
-  },
-  {
-    "region_stem": "european_music",
-    "region_label": "Europe",
-    "installment_number": 5,
-    "era": "ROMANTIC_pt2",
-    "start_year": 1860,
-    "end_year": 1910,
-    "section_title": "LATE-ROMANTIC PIANO, CONCERTO & OPERA (c. 1880-1910)",
-    "section_intro": "The grand Romantic tradition reaches a final flowering: Rachmaninoff's sweeping piano Romanticism (carried into the 20th century), Grieg and Franck's concerted works, and the rise of Italian 'verismo' opera -- gritty, passionate, real-life drama -- in Puccini and Leoncavallo.",
-    "title": "Turandot: Nessun dorma",
-    "artist": "Giacomo Puccini",
-    "is_traditional": false,
-    "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 65
-  },
-  {
-    "region_stem": "european_music",
-    "region_label": "Europe",
-    "installment_number": 5,
-    "era": "ROMANTIC_pt2",
-    "start_year": 1860,
-    "end_year": 1910,
-    "section_title": "LATE-ROMANTIC PIANO, CONCERTO & OPERA (c. 1880-1910)",
-    "section_intro": "The grand Romantic tradition reaches a final flowering: Rachmaninoff's sweeping piano Romanticism (carried into the 20th century), Grieg and Franck's concerted works, and the rise of Italian 'verismo' opera -- gritty, passionate, real-life drama -- in Puccini and Leoncavallo.",
-    "title": "Gianni Schicchi: O mio babbino caro",
-    "artist": "Giacomo Puccini",
-    "is_traditional": false,
-    "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 66
+    "line_number": 63
   },
   {
     "region_stem": "european_music",
@@ -19242,7 +19197,7 @@
     "artist": "Ruggero Leoncavallo",
     "is_traditional": false,
     "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 67
+    "line_number": 64
   },
   {
     "region_stem": "european_music",
@@ -19257,7 +19212,7 @@
     "artist": "Cesar Franck",
     "is_traditional": false,
     "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 68
+    "line_number": 65
   },
   {
     "region_stem": "european_music",
@@ -19272,7 +19227,7 @@
     "artist": "",
     "is_traditional": true,
     "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 74
+    "line_number": 71
   },
   {
     "region_stem": "european_music",
@@ -19287,7 +19242,7 @@
     "artist": "",
     "is_traditional": true,
     "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 75
+    "line_number": 72
   },
   {
     "region_stem": "european_music",
@@ -19302,7 +19257,7 @@
     "artist": "",
     "is_traditional": true,
     "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 76
+    "line_number": 73
   },
   {
     "region_stem": "european_music",
@@ -19317,7 +19272,7 @@
     "artist": "",
     "is_traditional": true,
     "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 77
+    "line_number": 74
   },
   {
     "region_stem": "european_music",
@@ -19332,7 +19287,7 @@
     "artist": "",
     "is_traditional": true,
     "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 78
+    "line_number": 75
   },
   {
     "region_stem": "european_music",
@@ -19347,7 +19302,7 @@
     "artist": "",
     "is_traditional": true,
     "source_file": "survey/european_music_5_ROMANTIC_pt2.md",
-    "line_number": 79
+    "line_number": 76
   },
   {
     "region_stem": "european_music",
@@ -20023,6 +19978,51 @@
     "is_traditional": false,
     "source_file": "survey/european_music_6_MODERNISM_POP.md",
     "line_number": 89
+  },
+  {
+    "region_stem": "european_music",
+    "region_label": "Europe",
+    "installment_number": 6,
+    "era": "MODERNISM_POP",
+    "start_year": 1900,
+    "end_year": 1945,
+    "section_title": "LATE-ROMANTIC OPERA & CONCERTO IN THE NEW CENTURY (c. 1918-1934)",
+    "section_intro": "Opera and the piano concerto keep their Romantic voice well into the new century. Puccini's Gianni Schicchi (1918) and his unfinished Turandot (premiered 1926, after his death) close the great Italian line, while Rachmaninoff's Rhapsody on a Theme of Paganini (1934) is a late-Romantic concerto written between the wars. (Moved here from Installment 5, whose range ends in 1910.)",
+    "title": "Gianni Schicchi: O mio babbino caro",
+    "artist": "Giacomo Puccini",
+    "is_traditional": false,
+    "source_file": "survey/european_music_6_MODERNISM_POP.md",
+    "line_number": 95
+  },
+  {
+    "region_stem": "european_music",
+    "region_label": "Europe",
+    "installment_number": 6,
+    "era": "MODERNISM_POP",
+    "start_year": 1900,
+    "end_year": 1945,
+    "section_title": "LATE-ROMANTIC OPERA & CONCERTO IN THE NEW CENTURY (c. 1918-1934)",
+    "section_intro": "Opera and the piano concerto keep their Romantic voice well into the new century. Puccini's Gianni Schicchi (1918) and his unfinished Turandot (premiered 1926, after his death) close the great Italian line, while Rachmaninoff's Rhapsody on a Theme of Paganini (1934) is a late-Romantic concerto written between the wars. (Moved here from Installment 5, whose range ends in 1910.)",
+    "title": "Turandot: Nessun dorma",
+    "artist": "Giacomo Puccini",
+    "is_traditional": false,
+    "source_file": "survey/european_music_6_MODERNISM_POP.md",
+    "line_number": 96
+  },
+  {
+    "region_stem": "european_music",
+    "region_label": "Europe",
+    "installment_number": 6,
+    "era": "MODERNISM_POP",
+    "start_year": 1900,
+    "end_year": 1945,
+    "section_title": "LATE-ROMANTIC OPERA & CONCERTO IN THE NEW CENTURY (c. 1918-1934)",
+    "section_intro": "Opera and the piano concerto keep their Romantic voice well into the new century. Puccini's Gianni Schicchi (1918) and his unfinished Turandot (premiered 1926, after his death) close the great Italian line, while Rachmaninoff's Rhapsody on a Theme of Paganini (1934) is a late-Romantic concerto written between the wars. (Moved here from Installment 5, whose range ends in 1910.)",
+    "title": "Rhapsody on a Theme of Paganini: Variation 18",
+    "artist": "Sergei Rachmaninoff",
+    "is_traditional": false,
+    "source_file": "survey/european_music_6_MODERNISM_POP.md",
+    "line_number": 97
   },
   {
     "region_stem": "european_music",
@@ -30277,7 +30277,7 @@
     "start_year": 1980,
     "end_year": 2000,
     "section_title": "SALIF KEITA: THE GOLDEN VOICE (Mali)",
-    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance. (Scope note: 'Yamore' is a duet with Cape Verde's Cesaria Evora, credited here to Keita.)",
+    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance.",
     "title": "Mandjou",
     "artist": "Salif Keita",
     "is_traditional": false,
@@ -30292,7 +30292,7 @@
     "start_year": 1980,
     "end_year": 2000,
     "section_title": "SALIF KEITA: THE GOLDEN VOICE (Mali)",
-    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance. (Scope note: 'Yamore' is a duet with Cape Verde's Cesaria Evora, credited here to Keita.)",
+    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance.",
     "title": "Soro (Afriki)",
     "artist": "Salif Keita",
     "is_traditional": false,
@@ -30307,8 +30307,8 @@
     "start_year": 1980,
     "end_year": 2000,
     "section_title": "SALIF KEITA: THE GOLDEN VOICE (Mali)",
-    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance. (Scope note: 'Yamore' is a duet with Cape Verde's Cesaria Evora, credited here to Keita.)",
-    "title": "Yamore",
+    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance.",
+    "title": "Nou Pas Bouger",
     "artist": "Salif Keita",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
@@ -30322,57 +30322,12 @@
     "start_year": 1980,
     "end_year": 2000,
     "section_title": "SALIF KEITA: THE GOLDEN VOICE (Mali)",
-    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance. (Scope note: 'Yamore' is a duet with Cape Verde's Cesaria Evora, credited here to Keita.)",
-    "title": "Madan",
-    "artist": "Salif Keita",
-    "is_traditional": false,
-    "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 12
-  },
-  {
-    "region_stem": "ssa_west_music",
-    "region_label": "Sub-Saharan Africa: West",
-    "installment_number": 6,
-    "era": "MANDE_SUPERSTARS_WORLDMUSIC",
-    "start_year": 1980,
-    "end_year": 2000,
-    "section_title": "SALIF KEITA: THE GOLDEN VOICE (Mali)",
-    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance. (Scope note: 'Yamore' is a duet with Cape Verde's Cesaria Evora, credited here to Keita.)",
-    "title": "Nou Pas Bouger",
-    "artist": "Salif Keita",
-    "is_traditional": false,
-    "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 13
-  },
-  {
-    "region_stem": "ssa_west_music",
-    "region_label": "Sub-Saharan Africa: West",
-    "installment_number": 6,
-    "era": "MANDE_SUPERSTARS_WORLDMUSIC",
-    "start_year": 1980,
-    "end_year": 2000,
-    "section_title": "SALIF KEITA: THE GOLDEN VOICE (Mali)",
-    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance. (Scope note: 'Yamore' is a duet with Cape Verde's Cesaria Evora, credited here to Keita.)",
-    "title": "La Difference",
-    "artist": "Salif Keita",
-    "is_traditional": false,
-    "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 14
-  },
-  {
-    "region_stem": "ssa_west_music",
-    "region_label": "Sub-Saharan Africa: West",
-    "installment_number": 6,
-    "era": "MANDE_SUPERSTARS_WORLDMUSIC",
-    "start_year": 1980,
-    "end_year": 2000,
-    "section_title": "SALIF KEITA: THE GOLDEN VOICE (Mali)",
-    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance. (Scope note: 'Yamore' is a duet with Cape Verde's Cesaria Evora, credited here to Keita.)",
+    "section_intro": "Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance.",
     "title": "Tekere",
     "artist": "Salif Keita",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 15
+    "line_number": 12
   },
   {
     "region_stem": "ssa_west_music",
@@ -30387,7 +30342,7 @@
     "artist": "Mory Kante",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 21
+    "line_number": 18
   },
   {
     "region_stem": "ssa_west_music",
@@ -30402,7 +30357,7 @@
     "artist": "Mory Kante",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 22
+    "line_number": 19
   },
   {
     "region_stem": "ssa_west_music",
@@ -30417,7 +30372,7 @@
     "artist": "Mory Kante",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 23
+    "line_number": 20
   },
   {
     "region_stem": "ssa_west_music",
@@ -30432,7 +30387,7 @@
     "artist": "Youssou N'Dour",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 29
+    "line_number": 26
   },
   {
     "region_stem": "ssa_west_music",
@@ -30447,7 +30402,7 @@
     "artist": "Youssou N'Dour",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 30
+    "line_number": 27
   },
   {
     "region_stem": "ssa_west_music",
@@ -30462,7 +30417,7 @@
     "artist": "Youssou N'Dour",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 31
+    "line_number": 28
   },
   {
     "region_stem": "ssa_west_music",
@@ -30477,7 +30432,7 @@
     "artist": "Youssou N'Dour",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 32
+    "line_number": 29
   },
   {
     "region_stem": "ssa_west_music",
@@ -30492,7 +30447,7 @@
     "artist": "Youssou N'Dour",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 33
+    "line_number": 30
   },
   {
     "region_stem": "ssa_west_music",
@@ -30507,7 +30462,7 @@
     "artist": "Baaba Maal",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 39
+    "line_number": 36
   },
   {
     "region_stem": "ssa_west_music",
@@ -30522,7 +30477,7 @@
     "artist": "Baaba Maal",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 40
+    "line_number": 37
   },
   {
     "region_stem": "ssa_west_music",
@@ -30537,7 +30492,7 @@
     "artist": "Ismael Lo",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 41
+    "line_number": 38
   },
   {
     "region_stem": "ssa_west_music",
@@ -30552,7 +30507,7 @@
     "artist": "Ismael Lo",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 42
+    "line_number": 39
   },
   {
     "region_stem": "ssa_west_music",
@@ -30567,7 +30522,7 @@
     "artist": "Toure Kunda",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 43
+    "line_number": 40
   },
   {
     "region_stem": "ssa_west_music",
@@ -30582,7 +30537,7 @@
     "artist": "Orchestra Baobab",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 44
+    "line_number": 41
   },
   {
     "region_stem": "ssa_west_music",
@@ -30597,7 +30552,7 @@
     "artist": "Ali Farka Toure",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 50
+    "line_number": 47
   },
   {
     "region_stem": "ssa_west_music",
@@ -30612,7 +30567,7 @@
     "artist": "Ali Farka Toure",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 51
+    "line_number": 48
   },
   {
     "region_stem": "ssa_west_music",
@@ -30627,7 +30582,7 @@
     "artist": "Ali Farka Toure",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 52
+    "line_number": 49
   },
   {
     "region_stem": "ssa_west_music",
@@ -30642,22 +30597,7 @@
     "artist": "Ali Farka Toure",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 53
-  },
-  {
-    "region_stem": "ssa_west_music",
-    "region_label": "Sub-Saharan Africa: West",
-    "installment_number": 6,
-    "era": "MANDE_SUPERSTARS_WORLDMUSIC",
-    "start_year": 1980,
-    "end_year": 2000,
-    "section_title": "ALI FARKA TOURÉ & DESERT BLUES (Mali)",
-    "section_intro": "From Niafunke on the Niger bend, Ali Farka Toure played a hypnotic, one-chord guitar music that sounded uncannily like the Mississippi blues -- because, he argued, the blues had gone the other way, born of Malian roots carried across the Atlantic. His 1994 'Talking Timbuktu' with Ry Cooder won a Grammy. Cross-link: this is the single clearest musical proof of the West-Africa-to-US-blues thread (John Lee Hooker especially).",
-    "title": "Debe (In the Heart of the Moon)",
-    "artist": "Ali Farka Toure & Toumani Diabate",
-    "is_traditional": false,
-    "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 54
+    "line_number": 50
   },
   {
     "region_stem": "ssa_west_music",
@@ -30672,7 +30612,7 @@
     "artist": "Oumou Sangare",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 60
+    "line_number": 56
   },
   {
     "region_stem": "ssa_west_music",
@@ -30687,7 +30627,7 @@
     "artist": "Oumou Sangare",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 61
+    "line_number": 57
   },
   {
     "region_stem": "ssa_west_music",
@@ -30702,7 +30642,7 @@
     "artist": "Oumou Sangare",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 62
+    "line_number": 58
   },
   {
     "region_stem": "ssa_west_music",
@@ -30717,7 +30657,7 @@
     "artist": "Oumou Sangare",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 63
+    "line_number": 59
   },
   {
     "region_stem": "ssa_west_music",
@@ -30732,7 +30672,7 @@
     "artist": "Nahawa Doumbia",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 64
+    "line_number": 60
   },
   {
     "region_stem": "ssa_west_music",
@@ -30747,7 +30687,7 @@
     "artist": "Angelique Kidjo",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 70
+    "line_number": 66
   },
   {
     "region_stem": "ssa_west_music",
@@ -30762,7 +30702,7 @@
     "artist": "Angelique Kidjo",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 71
+    "line_number": 67
   },
   {
     "region_stem": "ssa_west_music",
@@ -30777,7 +30717,7 @@
     "artist": "Angelique Kidjo",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 72
+    "line_number": 68
   },
   {
     "region_stem": "ssa_west_music",
@@ -30792,7 +30732,7 @@
     "artist": "Toumani Diabate & the Symmetric Orchestra",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 73
+    "line_number": 69
   },
   {
     "region_stem": "ssa_west_music",
@@ -30807,7 +30747,7 @@
     "artist": "Amadou & Mariam",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 74
+    "line_number": 70
   },
   {
     "region_stem": "ssa_west_music",
@@ -30822,7 +30762,7 @@
     "artist": "",
     "is_traditional": true,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 80
+    "line_number": 76
   },
   {
     "region_stem": "ssa_west_music",
@@ -30837,7 +30777,7 @@
     "artist": "",
     "is_traditional": true,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 81
+    "line_number": 77
   },
   {
     "region_stem": "ssa_west_music",
@@ -30852,7 +30792,7 @@
     "artist": "",
     "is_traditional": true,
     "source_file": "survey/ssa_west_music_6_MANDE_SUPERSTARS_WORLDMUSIC.md",
-    "line_number": 82
+    "line_number": 78
   },
   {
     "region_stem": "ssa_west_music",
@@ -30951,13 +30891,73 @@
     "era": "MODERN_AFROBEATS_GLOBAL",
     "start_year": 2000,
     "end_year": null,
+    "section_title": "THE MALIAN ELDERS RETURN: SALIF KEITA & ALI FARKA TOURE (c. 2002-2009)",
+    "section_intro": "Two stars of Installment 6 made some of their most admired records after 2000. Salif Keita's 'Yamore' (2002, a duet with Cape Verde's Cesaria Evora, credited here to Keita), 'Madan' (2003) and 'La Difference' (2009) come from his later albums, and Ali Farka Toure and Toumani Diabate's 'Debe' opens their 2005 album In the Heart of the Moon. (Moved here from Installment 6, whose range ends in 2000.)",
+    "title": "Yamore",
+    "artist": "Salif Keita",
+    "is_traditional": false,
+    "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
+    "line_number": 20
+  },
+  {
+    "region_stem": "ssa_west_music",
+    "region_label": "Sub-Saharan Africa: West",
+    "installment_number": 7,
+    "era": "MODERN_AFROBEATS_GLOBAL",
+    "start_year": 2000,
+    "end_year": null,
+    "section_title": "THE MALIAN ELDERS RETURN: SALIF KEITA & ALI FARKA TOURE (c. 2002-2009)",
+    "section_intro": "Two stars of Installment 6 made some of their most admired records after 2000. Salif Keita's 'Yamore' (2002, a duet with Cape Verde's Cesaria Evora, credited here to Keita), 'Madan' (2003) and 'La Difference' (2009) come from his later albums, and Ali Farka Toure and Toumani Diabate's 'Debe' opens their 2005 album In the Heart of the Moon. (Moved here from Installment 6, whose range ends in 2000.)",
+    "title": "Madan",
+    "artist": "Salif Keita",
+    "is_traditional": false,
+    "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
+    "line_number": 21
+  },
+  {
+    "region_stem": "ssa_west_music",
+    "region_label": "Sub-Saharan Africa: West",
+    "installment_number": 7,
+    "era": "MODERN_AFROBEATS_GLOBAL",
+    "start_year": 2000,
+    "end_year": null,
+    "section_title": "THE MALIAN ELDERS RETURN: SALIF KEITA & ALI FARKA TOURE (c. 2002-2009)",
+    "section_intro": "Two stars of Installment 6 made some of their most admired records after 2000. Salif Keita's 'Yamore' (2002, a duet with Cape Verde's Cesaria Evora, credited here to Keita), 'Madan' (2003) and 'La Difference' (2009) come from his later albums, and Ali Farka Toure and Toumani Diabate's 'Debe' opens their 2005 album In the Heart of the Moon. (Moved here from Installment 6, whose range ends in 2000.)",
+    "title": "La Difference",
+    "artist": "Salif Keita",
+    "is_traditional": false,
+    "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
+    "line_number": 22
+  },
+  {
+    "region_stem": "ssa_west_music",
+    "region_label": "Sub-Saharan Africa: West",
+    "installment_number": 7,
+    "era": "MODERN_AFROBEATS_GLOBAL",
+    "start_year": 2000,
+    "end_year": null,
+    "section_title": "THE MALIAN ELDERS RETURN: SALIF KEITA & ALI FARKA TOURE (c. 2002-2009)",
+    "section_intro": "Two stars of Installment 6 made some of their most admired records after 2000. Salif Keita's 'Yamore' (2002, a duet with Cape Verde's Cesaria Evora, credited here to Keita), 'Madan' (2003) and 'La Difference' (2009) come from his later albums, and Ali Farka Toure and Toumani Diabate's 'Debe' opens their 2005 album In the Heart of the Moon. (Moved here from Installment 6, whose range ends in 2000.)",
+    "title": "Debe (In the Heart of the Moon)",
+    "artist": "Ali Farka Toure & Toumani Diabate",
+    "is_traditional": false,
+    "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
+    "line_number": 23
+  },
+  {
+    "region_stem": "ssa_west_music",
+    "region_label": "Sub-Saharan Africa: West",
+    "installment_number": 7,
+    "era": "MODERN_AFROBEATS_GLOBAL",
+    "start_year": 2000,
+    "end_year": null,
     "section_title": "P-SQUARE, D'BANJ & THE MO'HITS TAKEOVER (c. 2007-2012)",
     "section_intro": "The late 2000s belonged to the twins P-Square and to the Mo'Hits camp of D'banj and producer Don Jazzy. D'banj's 2011 'Oliver Twist' cracked the UK Top 10 -- the first real sign Afropop could go global -- while 9ice's Yoruba-proverb hip-hop and Wande Coal's silky vocals set templates the next generation would build on.",
     "title": "Do Me",
     "artist": "P-Square",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 20
+    "line_number": 29
   },
   {
     "region_stem": "ssa_west_music",
@@ -30972,7 +30972,7 @@
     "artist": "P-Square",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 21
+    "line_number": 30
   },
   {
     "region_stem": "ssa_west_music",
@@ -30987,7 +30987,7 @@
     "artist": "P-Square",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 22
+    "line_number": 31
   },
   {
     "region_stem": "ssa_west_music",
@@ -31002,7 +31002,7 @@
     "artist": "D'banj",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 23
+    "line_number": 32
   },
   {
     "region_stem": "ssa_west_music",
@@ -31017,7 +31017,7 @@
     "artist": "D'banj",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 24
+    "line_number": 33
   },
   {
     "region_stem": "ssa_west_music",
@@ -31032,7 +31032,7 @@
     "artist": "9ice",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 25
+    "line_number": 34
   },
   {
     "region_stem": "ssa_west_music",
@@ -31047,7 +31047,7 @@
     "artist": "Wande Coal",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 26
+    "line_number": 35
   },
   {
     "region_stem": "ssa_west_music",
@@ -31062,7 +31062,7 @@
     "artist": "Wizkid",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 32
+    "line_number": 41
   },
   {
     "region_stem": "ssa_west_music",
@@ -31077,7 +31077,7 @@
     "artist": "Wizkid",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 33
+    "line_number": 42
   },
   {
     "region_stem": "ssa_west_music",
@@ -31092,7 +31092,7 @@
     "artist": "Wizkid",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 34
+    "line_number": 43
   },
   {
     "region_stem": "ssa_west_music",
@@ -31107,7 +31107,7 @@
     "artist": "Wizkid",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 35
+    "line_number": 44
   },
   {
     "region_stem": "ssa_west_music",
@@ -31122,7 +31122,7 @@
     "artist": "Wizkid",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 36
+    "line_number": 45
   },
   {
     "region_stem": "ssa_west_music",
@@ -31137,7 +31137,7 @@
     "artist": "Wizkid",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 37
+    "line_number": 46
   },
   {
     "region_stem": "ssa_west_music",
@@ -31152,7 +31152,7 @@
     "artist": "Davido",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 43
+    "line_number": 52
   },
   {
     "region_stem": "ssa_west_music",
@@ -31167,7 +31167,7 @@
     "artist": "Davido",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 44
+    "line_number": 53
   },
   {
     "region_stem": "ssa_west_music",
@@ -31182,7 +31182,7 @@
     "artist": "Davido",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 45
+    "line_number": 54
   },
   {
     "region_stem": "ssa_west_music",
@@ -31197,7 +31197,7 @@
     "artist": "Davido",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 46
+    "line_number": 55
   },
   {
     "region_stem": "ssa_west_music",
@@ -31212,7 +31212,7 @@
     "artist": "Davido",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 47
+    "line_number": 56
   },
   {
     "region_stem": "ssa_west_music",
@@ -31227,7 +31227,7 @@
     "artist": "Burna Boy",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 53
+    "line_number": 62
   },
   {
     "region_stem": "ssa_west_music",
@@ -31242,7 +31242,7 @@
     "artist": "Burna Boy",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 54
+    "line_number": 63
   },
   {
     "region_stem": "ssa_west_music",
@@ -31257,7 +31257,7 @@
     "artist": "Burna Boy",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 55
+    "line_number": 64
   },
   {
     "region_stem": "ssa_west_music",
@@ -31272,7 +31272,7 @@
     "artist": "Burna Boy",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 56
+    "line_number": 65
   },
   {
     "region_stem": "ssa_west_music",
@@ -31287,7 +31287,7 @@
     "artist": "Burna Boy",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 57
+    "line_number": 66
   },
   {
     "region_stem": "ssa_west_music",
@@ -31302,7 +31302,7 @@
     "artist": "Burna Boy",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 58
+    "line_number": 67
   },
   {
     "region_stem": "ssa_west_music",
@@ -31317,7 +31317,7 @@
     "artist": "CKay",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 64
+    "line_number": 73
   },
   {
     "region_stem": "ssa_west_music",
@@ -31332,7 +31332,7 @@
     "artist": "Rema",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 65
+    "line_number": 74
   },
   {
     "region_stem": "ssa_west_music",
@@ -31347,7 +31347,7 @@
     "artist": "Fireboy DML",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 66
+    "line_number": 75
   },
   {
     "region_stem": "ssa_west_music",
@@ -31362,7 +31362,7 @@
     "artist": "Ayra Starr",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 67
+    "line_number": 76
   },
   {
     "region_stem": "ssa_west_music",
@@ -31377,7 +31377,7 @@
     "artist": "Asake",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 68
+    "line_number": 77
   },
   {
     "region_stem": "ssa_west_music",
@@ -31392,7 +31392,7 @@
     "artist": "Tems",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 69
+    "line_number": 78
   },
   {
     "region_stem": "ssa_west_music",
@@ -31407,7 +31407,7 @@
     "artist": "Yemi Alade",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 70
+    "line_number": 79
   },
   {
     "region_stem": "ssa_west_music",
@@ -31422,7 +31422,7 @@
     "artist": "Tiwa Savage",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 71
+    "line_number": 80
   },
   {
     "region_stem": "ssa_west_music",
@@ -31437,7 +31437,7 @@
     "artist": "Reggie Rockstone",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 77
+    "line_number": 86
   },
   {
     "region_stem": "ssa_west_music",
@@ -31452,7 +31452,7 @@
     "artist": "Sarkodie",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 78
+    "line_number": 87
   },
   {
     "region_stem": "ssa_west_music",
@@ -31467,7 +31467,7 @@
     "artist": "Shatta Wale",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 79
+    "line_number": 88
   },
   {
     "region_stem": "ssa_west_music",
@@ -31482,7 +31482,7 @@
     "artist": "King Promise",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 80
+    "line_number": 89
   },
   {
     "region_stem": "ssa_west_music",
@@ -31497,7 +31497,7 @@
     "artist": "Gyakie",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 81
+    "line_number": 90
   },
   {
     "region_stem": "ssa_west_music",
@@ -31512,7 +31512,7 @@
     "artist": "R2Bees",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 82
+    "line_number": 91
   },
   {
     "region_stem": "ssa_west_music",
@@ -31527,7 +31527,7 @@
     "artist": "Fuse ODG",
     "is_traditional": false,
     "source_file": "survey/ssa_west_music_7_MODERN_AFROBEATS_GLOBAL.md",
-    "line_number": 83
+    "line_number": 92
   },
   {
     "region_stem": "ssa_south_music",

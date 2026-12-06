@@ -1,17 +1,14 @@
 # The Story of West African Music — Installment 6: The Mande Superstars & the World-Music Era (c. 1980-2000)
 
-In the 1980s and 90s West Africa conquers the global stage. The griot tradition of Installment 1, the dance bands of Installment 3, and cheap electric amplification meet the new international 'world music' industry (headquartered in Paris and London), and a generation of Malian and Senegalese stars becomes globally famous without leaving their languages behind. Mali's SALIF KEITA -- a nobleman and an albino who broke caste taboo to sing -- carries 'the golden voice' worldwide; MORY KANTE electrifies the kora and scores the first African million-seller in Europe ('Ye Ke Ye Ke'); Senegal's YOUSSOU N'DOUR turns Wolof MBALAX into a world language and lands a global No. 1 with '7 Seconds'; ALI FARKA TOURE reveals the deep kinship between Malian song and American blues; and OUMOU SANGARE gives the Wassoulou women's tradition a fierce modern voice. Cross-links run everywhere: Ali Farka to John Lee Hooker and the whole US blues story (the blues was always partly Malian); the world-music business to Paris and London; and Mande melody back toward the Caribbean and Latin surveys. Region: named artists are Malian, Senegalese, Guinean, or Beninese; foreign duet partners (Neneh Cherry, Cesaria Evora, Ry Cooder) are noted, with the West African lead credited. Scope calls flagged.
+In the 1980s and 90s West Africa conquers the global stage. The griot tradition of Installment 1, the dance bands of Installment 3, and cheap electric amplification meet the new international 'world music' industry (headquartered in Paris and London), and a generation of Malian and Senegalese stars becomes globally famous without leaving their languages behind. Mali's SALIF KEITA -- a nobleman and an albino who broke caste taboo to sing -- carries 'the golden voice' worldwide; MORY KANTE electrifies the kora and scores the first African million-seller in Europe ('Ye Ke Ye Ke'); Senegal's YOUSSOU N'DOUR turns Wolof MBALAX into a world language and lands a global No. 1 with '7 Seconds'; ALI FARKA TOURE reveals the deep kinship between Malian song and American blues; and OUMOU SANGARE gives the Wassoulou women's tradition a fierce modern voice. Cross-links run everywhere: Ali Farka to John Lee Hooker and the whole US blues story (the blues was always partly Malian); the world-music business to Paris and London; and Mande melody back toward the Caribbean and Latin surveys. Region: named artists are Malian, Senegalese, Guinean, or Beninese; foreign duet partners (Neneh Cherry, Ry Cooder) are noted, with the West African lead credited. Scope calls flagged.
 
 ## SALIF KEITA: THE GOLDEN VOICE (Mali)
 
-Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance. (Scope note: 'Yamore' is a duet with Cape Verde's Cesaria Evora, credited here to Keita.)
+Salif Keita rose through Bamako's Rail Band and Les Ambassadeurs before going solo and, with the 1987 album 'Soro', defining the lush, soaring Mande pop of the era. A descendant of Sundiata himself, singing was forbidden to his noble caste -- and being albino made him an outcast twice over; his career is an act of defiance.
 
 - Mandjou — Salif Keita
 - Soro (Afriki) — Salif Keita
-- Yamore — Salif Keita
-- Madan — Salif Keita
 - Nou Pas Bouger — Salif Keita
-- La Difference — Salif Keita
 - Tekere — Salif Keita
 
 ## MORY KANTÉ & THE ELECTRIC KORA (Guinea/Mali)
@@ -51,7 +48,6 @@ From Niafunke on the Niger bend, Ali Farka Toure played a hypnotic, one-chord gu
 - Diaraby — Ali Farka Toure
 - Amandrai — Ali Farka Toure
 - Soukora — Ali Farka Toure
-- Debe (In the Heart of the Moon) — Ali Farka Toure & Toumani Diabate
 
 ## THE WASSOULOU WOMEN: OUMOU SANGARÉ & THE FEMALE VOICE (Mali)
 
