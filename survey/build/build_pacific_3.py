@@ -32,7 +32,7 @@ SECTIONS = [
         "settled these tiny, scattered atolls.",
         [
             ("Micronesian chant & group song", None),
-            ("The stick dance (the Marshallese & Yapese bwebwenato)", None),
+            ("The stick dance (the Marshallese jobwa & Yapese stick dances)", None),
             ("Navigation chant (the wayfinders' songs)", None),
             ("The atoll cultures of Micronesia (chant & dance)", None),
         ],
