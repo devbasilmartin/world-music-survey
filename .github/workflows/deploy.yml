@@ -1,0 +1,114 @@
+name: deploy
+
+# Manual only: run it from the Actions tab once docs/azure.md is done.
+on:
+  workflow_dispatch:
+    inputs:
+      load_data:
+        description: "Also apply migrations and load survey/tracks.json into Azure SQL"
+        type: boolean
+        default: true
+
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  # Repository variables and secrets are listed in docs/azure.md.
+  API_APP: ${{ vars.AZURE_API_APP }}
+  SQL_SERVER: ${{ vars.AZURE_SQL_SERVER }}
+  RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
+
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+
+      - name: Publish the API
+        run: dotnet publish src/WorldMusicSurvey.Api -c Release -o publish
+
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Deploy the API
+        uses: azure/webapps-deploy@v3
+        with:
+          app-name: ${{ env.API_APP }}
+          package: publish
+
+  data:
+    if: ${{ inputs.load_data }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Open the SQL firewall for this runner
+        run: |
+          ip=$(curl -s https://api.ipify.org)
+          echo "RUNNER_IP=$ip" >> "$GITHUB_ENV"
+          az sql server firewall-rule create --resource-group "$RESOURCE_GROUP" \
+            --server "$SQL_SERVER" --name "github-runner-$GITHUB_RUN_ID" \
+            --start-ip-address "$ip" --end-ip-address "$ip"
+
+      - name: Apply migrations and load the survey (safe to re-run)
+        env:
+          ConnectionStrings__Survey: ${{ secrets.AZURE_SQL_CONNECTION_STRING }}
+        run: dotnet run --project src/WorldMusicSurvey.Seed -c Release
+
+      - name: Close the SQL firewall again
+        if: always()
+        run: |
+          az sql server firewall-rule delete --resource-group "$RESOURCE_GROUP" \
+            --server "$SQL_SERVER" --name "github-runner-$GITHUB_RUN_ID" --yes
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: src/web/package-lock.json
+
+      - name: Point the production build at the deployed API
+        env:
+          API_BASE_URL: ${{ vars.API_BASE_URL }}
+        run: |
+          test -n "$API_BASE_URL" || { echo "Set the API_BASE_URL repository variable"; exit 1; }
+          sed -i "s|apiBaseUrl: ''|apiBaseUrl: '${API_BASE_URL%/}'|" src/web/src/environments/environment.ts
+          grep apiBaseUrl src/web/src/environments/environment.ts
+
+      - name: Build the web app
+        working-directory: src/web
+        run: |
+          npm ci
+          npm run build
+
+      - name: Deploy the web app
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
+          action: upload
+          app_location: src/web/dist/world-music-survey-web/browser
+          skip_app_build: true
+          skip_api_build: true
