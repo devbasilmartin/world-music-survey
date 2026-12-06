@@ -77,3 +77,11 @@ jobs:
 
       - name: Build the web app
         run: npm run build
+
+  infra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile the Bicep template (no Azure login, nothing is deployed)
+        run: az bicep build --file infra/main.bicep --stdout > /dev/null

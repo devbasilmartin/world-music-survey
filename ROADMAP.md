@@ -20,7 +20,8 @@ Open work is tracked in [GitHub Issues](https://github.com/devbasilmartin/world-
 2. `tracks.json` / `tracks.csv` export from the Python tools, with tests. *(done)*
 3. Database schema and a seed loader. *(done)*
 4. ASP.NET Core API with tests. *(done)*
-5. Angular front end. ([#5](https://github.com/devbasilmartin/world-music-survey/issues/5))
+5. Angular front end. *(done)* ([#5](https://github.com/devbasilmartin/world-music-survey/issues/5))
 6. Azure deployment and a live demo link plus screenshot in the README. ([#6](https://github.com/devbasilmartin/world-music-survey/issues/6))
+   Template, deploy workflow and steps are written ([`docs/azure.md`](docs/azure.md)); creating the Azure resources is next.
 
 The content and tooling backlog from the survey phase is in `docs/FUTURE_ROADMAP.md`.
